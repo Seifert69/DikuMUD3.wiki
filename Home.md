@@ -1,2 +1,1 @@
-Welcome to the DikuMUD3 wiki!
-
+Welcome to the DikuMUD3 wiki!!
