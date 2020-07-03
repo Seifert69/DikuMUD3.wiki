@@ -1,1 +1,0 @@
-This will be the documentation for the zone compiler.
