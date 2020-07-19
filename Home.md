@@ -2,7 +2,7 @@
 
 Welcome!
 
-Documentation is automatically updated from the [https://wiki.dikumud.net/](https://wiki.dikumud.net/) and contributions are welcome there. Changes made here will be overwritten.
+Documentation is automatically updated from the [https://wiki.dikumud.com/](https://wiki.dikumud.com/) and contributions are welcome there. Changes made here will be overwritten.
 
 ## The Game
 * [Game Mechanics](../wiki/Manual:Game-Mechanics)
