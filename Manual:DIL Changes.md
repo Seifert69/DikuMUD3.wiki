@@ -1,20 +1,19 @@
-<div class="mw-parser-output"><p>===== <i>Temp list of changes. Will reorganize once I see what all we have.</i>
-<i> =====</i>
-</p>
-<div id="toc" class="toc"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2>Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<div class="mw-parser-output"><div id="toc" class="toc"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2>Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
 <ul>
-<li class="toclevel-1 tocsection-1"><a href="#Priority"><span class="tocnumber">1</span> <span class="toctext">Priority</span></a></li>
-<li class="toclevel-1 tocsection-2"><a href="#The-.27Unique.27-DIL-Flag"><span class="tocnumber">2</span> <span class="toctext">The 'Unique' DIL Flag</span></a></li>
-<li class="toclevel-1 tocsection-3"><a href="#Built-in-Player-DIL-Commands"><span class="tocnumber">3</span> <span class="toctext">Built-in Player DIL Commands</span></a>
+<li class="toclevel-1 tocsection-1"><a href="#Temp-list-of-changes.-Will-reorganize-once-I-see-what-all-we-have."><span class="tocnumber">1</span> <span class="toctext"><i>Temp list of changes. Will reorganize once I see what all we have.</i></span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Priority"><span class="tocnumber">2</span> <span class="toctext">Priority</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#The-.27Unique.27-DIL-Flag"><span class="tocnumber">3</span> <span class="toctext">The 'Unique' DIL Flag</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Built-in-Player-DIL-Commands"><span class="tocnumber">4</span> <span class="toctext">Built-in Player DIL Commands</span></a>
 <ul>
-<li class="toclevel-2 tocsection-4"><a href="#Alias"><span class="tocnumber">3.1</span> <span class="toctext">Alias</span></a></li>
-<li class="toclevel-2 tocsection-5"><a href="#Variable"><span class="tocnumber">3.2</span> <span class="toctext">Variable</span></a></li>
-<li class="toclevel-2 tocsection-6"><a href="#Trigger"><span class="tocnumber">3.3</span> <span class="toctext">Trigger</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Alias"><span class="tocnumber">4.1</span> <span class="toctext">Alias</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Variable"><span class="tocnumber">4.2</span> <span class="toctext">Variable</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Trigger"><span class="tocnumber">4.3</span> <span class="toctext">Trigger</span></a></li>
 </ul>
 </li>
 </ul>
 </div>
 
+<h5><span class="mw-headline" id="Temp_list_of_changes._Will_reorganize_once_I_see_what_all_we_have."><i>Temp list of changes. Will reorganize once I see what all we have.</i></span></h5>
 <h2><span class="mw-headline" id="Priority">Priority</span></h2>
 <p>How does a program determine it should run and pause others? 
 When performing a wstat &lt;unit&gt; func command on an object, the dil functions will display in order of priority; top to bottom with most important dils at the top. If a dil program is executing the priority command, it will block all programs below it. Many of the stock game functions call on the priority or FN_PRI to function properly.   
