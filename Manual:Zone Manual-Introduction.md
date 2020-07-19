@@ -55,10 +55,7 @@ the following texts that have been swallowed up by this book.
 <dt>Morgan Shafer</dt>
 <dd>Wrote the guild definition primer which explained teachers.</dd></dl>
 <h3><span id="Who_should_read_this_book?"></span><span class="mw-headline" id="Who_should_read_this_book.3F">Who should read this book?</span></h3>
-<p>This book was designed to be read by anyone who is thinking of writing
-areas for a VME server.  If you have wrote for other mud servers you will still
-need to at least skim every chapter because the VME is like no other mud engine
-and has some very interesting differences.
+<p>This book was designed to be read by anyone who is thinking of writing areas for a VME server.  If you have wrote for other mud servers you will still need to at least skim every chapter because the VME is like no other mud engine and has some very interesting differences.
 </p>
 <h3><span id="What_does_this_book_cover?"></span><span class="mw-headline" id="What_does_this_book_cover.3F">What does this book cover?</span></h3>
 <p>The topics covered in this book are everything to do with writing an
