@@ -45,15 +45,16 @@ Abilities range from 0 - 250.  [Link to or pull in ability section]
 For players the normal max for training abilities is [0..100] but no reason why you couldn't set it higher.
 </p>
 <h2><span class="mw-headline" id="Practice_Points">Practice Points</span></h2>
-<p>When you gain a new level you'll be awarded points to practice abilities, skills and spells.
+<p>When you gain a new level you'll be awarded points to practice abilities, skills, and spells.
 </p><p>For each level you'll be awarded:
 </p>
 <pre> Abilities = 10 * 4 through level 50&#160;? (2000 ability practice points in total per character lifetime)
  Skills &amp; Spells = 10 * 8 through unlimited levels. 
 </pre>
-<p>The 10 is picked as the average cost of an ability or a skill (so it's important that's about the average cost in how the guilds are defined). The 4 is chosen because you have 8 abilities and you should be able to master at least half of your abilities.
-</p><p>Each time you practice a skill, the skill increases in increments of five. 
-Each time you practice an ability the ability increases in increments of two.
+<p>When your virtual level reaches 100, the cost of training slowly increases and maxes out at 200.
+</p><p>The 10 is picked as the average cost of an ability or a skill (so it's important that's about the average cost in how the guilds are defined). The 4 is chosen because you have 8 abilities and you should be able to master at least half of your abilities.
+</p><p>Each time you practice a skill, the skill increases in increments of 2. 
+Each time you practice an ability the ability increases in increments of 1.
 </p>
 <table class="wikitable">
 

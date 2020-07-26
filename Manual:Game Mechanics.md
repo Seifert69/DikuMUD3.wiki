@@ -5,5 +5,5 @@
 <a href="./Manual:Game-Mechanics-Objects" title="Manual:Game Mechanics/Objects">Objects</a>
 <a href="./Manual:Game-Mechanics-Rooms" title="Manual:Game Mechanics/Rooms">Rooms</a>
 <a href="./Manual:Game-Mechanics-Monsters" title="Manual:Game Mechanics/Monsters">Monsters</a>
-<a href="/index.php?title=Manual:Game_Mechanics/Combat&amp;action=edit&amp;redlink=1" class="new" title="Manual:Game Mechanics/Combat (page does not exist)">Combat</a>
+<a href="./Manual:Game-Mechanics-Combat" title="Manual:Game Mechanics/Combat">Combat</a>
 </pre></div>
