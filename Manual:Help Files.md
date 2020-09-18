@@ -14,10 +14,10 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Acidswirl&amp;action=edit&amp;redlink=1" class="new" title="Help/Acidswirl (page does not exist)">Acidswirl</a></li>
 <li><a href="/index.php?title=Help/Admin&amp;action=edit&amp;redlink=1" class="new" title="Help/Admin (page does not exist)">Admin</a></li>
 <li><a href="/index.php?title=Help/Advanced&amp;action=edit&amp;redlink=1" class="new" title="Help/Advanced (page does not exist)">Advanced</a></li>
-<li><a href="/index.php?title=Help/Adze&amp;action=edit&amp;redlink=1" class="new" title="Help/Adze (page does not exist)">Adze</a></li>
+<li><a href="./Help-Adze" title="Help/Adze">Adze</a></li>
 <li><a href="/index.php?title=Help/Affect&amp;action=edit&amp;redlink=1" class="new" title="Help/Affect (page does not exist)">Affect</a></li>
-<li><a href="/index.php?title=Help/Age&amp;action=edit&amp;redlink=1" class="new" title="Help/Age (page does not exist)">Age</a></li>
-<li><a href="/index.php?title=Help/Aggressive&amp;action=edit&amp;redlink=1" class="new" title="Help/Aggressive (page does not exist)">Aggressive</a></li>
+<li><a href="./Help-Age" title="Help/Age">Age</a></li>
+<li><a href="./Help-Aggressive" title="Help/Aggressive">Aggressive</a></li>
 <li><a href="/index.php?title=Help/Aidundead&amp;action=edit&amp;redlink=1" class="new" title="Help/Aidundead (page does not exist)">Aidundead</a></li>
 <li><a href="/index.php?title=Help/Alias&amp;action=edit&amp;redlink=1" class="new" title="Help/Alias (page does not exist)">Alias</a></li>
 <li><a href="/index.php?title=Help/Alignment&amp;action=edit&amp;redlink=1" class="new" title="Help/Alignment (page does not exist)">Alignment</a></li>
