@@ -6,7 +6,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 </p><p><br />
 </p>
 <ul><li><a href="./Help-Accuse" title="Help/Accuse">Accuse</a></li>
-<li><a href="/index.php?title=Help/Acidball&amp;action=edit&amp;redlink=1" class="new" title="Help/Acidball (page does not exist)">Acidball</a></li>
+<li><a href="./Help-Acidball" title="Help/Acidball">Acidball</a></li>
 <li><a href="/index.php?title=Help/Acidbreath&amp;action=edit&amp;redlink=1" class="new" title="Help/Acidbreath (page does not exist)">Acidbreath</a></li>
 <li><a href="/index.php?title=Help/Aciddrop&amp;action=edit&amp;redlink=1" class="new" title="Help/Aciddrop (page does not exist)">Aciddrop</a></li>
 <li><a href="/index.php?title=Help/Acidresistance&amp;action=edit&amp;redlink=1" class="new" title="Help/Acidresistance (page does not exist)">Acidresistance</a></li>
