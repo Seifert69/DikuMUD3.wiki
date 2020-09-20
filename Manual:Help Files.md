@@ -430,9 +430,9 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Locateperson&amp;action=edit&amp;redlink=1" class="new" title="Help/Locateperson (page does not exist)">Locateperson</a></li>
 <li><a href="/index.php?title=Help/Lochaber&amp;action=edit&amp;redlink=1" class="new" title="Help/Lochaber (page does not exist)">Lochaber</a></li>
 <li><a href="/index.php?title=Help/Lock&amp;action=edit&amp;redlink=1" class="new" title="Help/Lock (page does not exist)">Lock</a></li>
-<li><a href="/index.php?title=Help/Loginguilds&amp;action=edit&amp;redlink=1" class="new" title="Help/Loginguilds (page does not exist)">Loginguilds</a></li>
-<li><a href="/index.php?title=Help/Login&amp;action=edit&amp;redlink=1" class="new" title="Help/Login (page does not exist)">Login</a></li>
-<li><a href="/index.php?title=Help/Loginraces&amp;action=edit&amp;redlink=1" class="new" title="Help/Loginraces (page does not exist)">Loginraces</a></li>
+<li><a href="./Help-Loginguilds" title="Help/Loginguilds">Loginguilds</a></li>
+<li><a href="./Help-Login" title="Help/Login">Login</a></li>
+<li><a href="./Help-Loginraces" title="Help/Loginraces">Loginraces</a></li>
 <li><a href="/index.php?title=Help/Longbow&amp;action=edit&amp;redlink=1" class="new" title="Help/Longbow (page does not exist)">Longbow</a></li>
 <li><a href="/index.php?title=Help/Longsword&amp;action=edit&amp;redlink=1" class="new" title="Help/Longsword (page does not exist)">Longsword</a></li>
 <li><a href="/index.php?title=Help/Look&amp;action=edit&amp;redlink=1" class="new" title="Help/Look (page does not exist)">Look</a></li>
@@ -489,7 +489,6 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Newbies&amp;action=edit&amp;redlink=1" class="new" title="Help/Newbies (page does not exist)">Newbies</a></li>
 <li><a href="/index.php?title=Help/Newplayercouncil&amp;action=edit&amp;redlink=1" class="new" title="Help/Newplayercouncil (page does not exist)">Newplayercouncil</a></li>
 <li><a href="/index.php?title=Help/News&amp;action=edit&amp;redlink=1" class="new" title="Help/News (page does not exist)">News</a></li>
-<li><a href="/index.php?title=Help/N.Html&amp;action=edit&amp;redlink=1" class="new" title="Help/N.Html (page does not exist)">N.Html#Npc</a></li>
 <li><a href="/index.php?title=Help/North&amp;action=edit&amp;redlink=1" class="new" title="Help/North (page does not exist)">North</a></li>
 <li><a href="/index.php?title=Help/Noshout&amp;action=edit&amp;redlink=1" class="new" title="Help/Noshout (page does not exist)">Noshout</a></li>
 <li><a href="/index.php?title=Help/Npc&amp;action=edit&amp;redlink=1" class="new" title="Help/Npc (page does not exist)">Npc</a></li>
