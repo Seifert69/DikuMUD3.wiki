@@ -12,15 +12,15 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Acidresistance&amp;action=edit&amp;redlink=1" class="new" title="Help/Acidresistance (page does not exist)">Acidresistance</a></li>
 <li><a href="/index.php?title=Help/Acidsphere&amp;action=edit&amp;redlink=1" class="new" title="Help/Acidsphere (page does not exist)">Acidsphere</a></li>
 <li><a href="/index.php?title=Help/Acidswirl&amp;action=edit&amp;redlink=1" class="new" title="Help/Acidswirl (page does not exist)">Acidswirl</a></li>
-<li><a href="/index.php?title=Help/Admin&amp;action=edit&amp;redlink=1" class="new" title="Help/Admin (page does not exist)">Admin</a></li>
-<li><a href="/index.php?title=Help/Advanced&amp;action=edit&amp;redlink=1" class="new" title="Help/Advanced (page does not exist)">Advanced</a></li>
+<li><a href="./Help-Admin" title="Help/Admin">Admin</a></li>
+<li><a href="./Help-Advanced" title="Help/Advanced">Advanced</a></li>
 <li><a href="./Help-Adze" title="Help/Adze">Adze</a></li>
-<li><a href="/index.php?title=Help/Affect&amp;action=edit&amp;redlink=1" class="new" title="Help/Affect (page does not exist)">Affect</a></li>
+<li><a href="./Help-Affect" title="Help/Affect">Affect</a></li>
 <li><a href="./Help-Age" title="Help/Age">Age</a></li>
 <li><a href="./Help-Aggressive" title="Help/Aggressive">Aggressive</a></li>
 <li><a href="/index.php?title=Help/Aidundead&amp;action=edit&amp;redlink=1" class="new" title="Help/Aidundead (page does not exist)">Aidundead</a></li>
 <li><a href="/index.php?title=Help/Alias&amp;action=edit&amp;redlink=1" class="new" title="Help/Alias (page does not exist)">Alias</a></li>
-<li><a href="/index.php?title=Help/Alignment&amp;action=edit&amp;redlink=1" class="new" title="Help/Alignment (page does not exist)">Alignment</a></li>
+<li><a href="./Help-Alignment" title="Help/Alignment">Alignment</a></li>
 <li><a href="/index.php?title=Help/Ambush&amp;action=edit&amp;redlink=1" class="new" title="Help/Ambush (page does not exist)">Ambush</a></li>
 <li><a href="/index.php?title=Help/Animatedead&amp;action=edit&amp;redlink=1" class="new" title="Help/Animatedead (page does not exist)">Animatedead</a></li>
 <li><a href="/index.php?title=Help/Annihilateundead&amp;action=edit&amp;redlink=1" class="new" title="Help/Annihilateundead (page does not exist)">Annihilateundead</a></li>
@@ -28,8 +28,8 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Appraisal&amp;action=edit&amp;redlink=1" class="new" title="Help/Appraisal (page does not exist)">Appraisal</a></li>
 <li><a href="/index.php?title=Help/Architect&amp;action=edit&amp;redlink=1" class="new" title="Help/Architect (page does not exist)">Architect</a></li>
 <li><a href="/index.php?title=Help/Armour&amp;action=edit&amp;redlink=1" class="new" title="Help/Armour (page does not exist)">Armour</a></li>
-<li><a href="/index.php?title=Help/Arrests&amp;action=edit&amp;redlink=1" class="new" title="Help/Arrests (page does not exist)">Arrests</a></li>
-<li><a href="/index.php?title=Help/Ask&amp;action=edit&amp;redlink=1" class="new" title="Help/Ask (page does not exist)">Ask</a></li>
+<li><a href="./Help-Arrests" title="Help/Arrests">Arrests</a></li>
+<li><a href="./Help-Ask" title="Help/Ask">Ask</a></li>
 <li><a href="/index.php?title=Help/Assassinate&amp;action=edit&amp;redlink=1" class="new" title="Help/Assassinate (page does not exist)">Assassinate</a></li>
 <li><a href="/index.php?title=Help/Assassin&amp;action=edit&amp;redlink=1" class="new" title="Help/Assassin (page does not exist)">Assassin</a></li>
 <li><a href="/index.php?title=Help/Assassinskills&amp;action=edit&amp;redlink=1" class="new" title="Help/Assassinskills (page does not exist)">Assassinskills</a></li>
@@ -37,7 +37,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Assassinweapons&amp;action=edit&amp;redlink=1" class="new" title="Help/Assassinweapons (page does not exist)">Assassinweapons</a></li>
 <li><a href="/index.php?title=Help/Assist&amp;action=edit&amp;redlink=1" class="new" title="Help/Assist (page does not exist)">Assist</a></li>
 <li><a href="/index.php?title=Help/Assrp&amp;action=edit&amp;redlink=1" class="new" title="Help/Assrp (page does not exist)">Assrp</a></li>
-<li><a href="/index.php?title=Help/Attackswitch&amp;action=edit&amp;redlink=1" class="new" title="Help/Attackswitch (page does not exist)">Attackswitch</a></li>
+<li><a href="./Help-Attackswitch" title="Help/Attackswitch">Attackswitch</a></li>
 <li><a href="/index.php?title=Help/Attributes&amp;action=edit&amp;redlink=1" class="new" title="Help/Attributes (page does not exist)">Attributes</a></li>
 <li><a href="/index.php?title=Help/Auction&amp;action=edit&amp;redlink=1" class="new" title="Help/Auction (page does not exist)">Auction</a></li>
 <li><a href="/index.php?title=Help/Awaken&amp;action=edit&amp;redlink=1" class="new" title="Help/Awaken (page does not exist)">Awaken</a></li>
@@ -68,7 +68,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Boneskin&amp;action=edit&amp;redlink=1" class="new" title="Help/Boneskin (page does not exist)">Boneskin</a></li>
 <li><a href="/index.php?title=Help/Bot&amp;action=edit&amp;redlink=1" class="new" title="Help/Bot (page does not exist)">Bot</a></li>
 <li><a href="/index.php?title=Help/Bounty&amp;action=edit&amp;redlink=1" class="new" title="Help/Bounty (page does not exist)">Bounty</a></li>
-<li><a href="/index.php?title=Help/Brain&amp;action=edit&amp;redlink=1" class="new" title="Help/Brain (page does not exist)">Brain</a></li>
+<li><a href="./Help-Brain" title="Help/Brain">Brain</a></li>
 <li><a href="/index.php?title=Help/Brambles&amp;action=edit&amp;redlink=1" class="new" title="Help/Brambles (page does not exist)">Brambles</a></li>
 <li><a href="/index.php?title=Help/Bravemode&amp;action=edit&amp;redlink=1" class="new" title="Help/Bravemode (page does not exist)">Bravemode</a></li>
 <li><a href="/index.php?title=Help/Break&amp;action=edit&amp;redlink=1" class="new" title="Help/Break (page does not exist)">Break</a></li>
