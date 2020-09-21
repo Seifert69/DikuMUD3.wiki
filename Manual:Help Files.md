@@ -19,7 +19,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="./Help-Age" title="Help/Age">Age</a></li>
 <li><a href="./Help-Aggressive" title="Help/Aggressive">Aggressive</a></li>
 <li><a href="/index.php?title=Help/Aidundead&amp;action=edit&amp;redlink=1" class="new" title="Help/Aidundead (page does not exist)">Aidundead</a></li>
-<li><a href="/index.php?title=Help/Alias&amp;action=edit&amp;redlink=1" class="new" title="Help/Alias (page does not exist)">Alias</a></li>
+<li><a href="./Help-Alias" title="Help/Alias">Alias</a></li>
 <li><a href="./Help-Alignment" title="Help/Alignment">Alignment</a></li>
 <li><a href="/index.php?title=Help/Ambush&amp;action=edit&amp;redlink=1" class="new" title="Help/Ambush (page does not exist)">Ambush</a></li>
 <li><a href="/index.php?title=Help/Animatedead&amp;action=edit&amp;redlink=1" class="new" title="Help/Animatedead (page does not exist)">Animatedead</a></li>
@@ -744,6 +744,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Transport&amp;action=edit&amp;redlink=1" class="new" title="Help/Transport (page does not exist)">Transport</a></li>
 <li><a href="/index.php?title=Help/Travel&amp;action=edit&amp;redlink=1" class="new" title="Help/Travel (page does not exist)">Travel</a></li>
 <li><a href="/index.php?title=Help/Trident&amp;action=edit&amp;redlink=1" class="new" title="Help/Trident (page does not exist)">Trident</a></li>
+<li><a href="./Help-Trigger" title="Help/Trigger">Trigger</a></li>
 <li><a href="/index.php?title=Help/Tripping&amp;action=edit&amp;redlink=1" class="new" title="Help/Tripping (page does not exist)">Tripping</a></li>
 <li><a href="/index.php?title=Help/Tsunami&amp;action=edit&amp;redlink=1" class="new" title="Help/Tsunami (page does not exist)">Tsunami</a></li>
 <li><a href="/index.php?title=Help/Tuborg&amp;action=edit&amp;redlink=1" class="new" title="Help/Tuborg (page does not exist)">Tuborg</a></li>
@@ -764,6 +765,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Use&amp;action=edit&amp;redlink=1" class="new" title="Help/Use (page does not exist)">Use</a></li>
 <li><a href="/index.php?title=Help/Valhalla&amp;action=edit&amp;redlink=1" class="new" title="Help/Valhalla (page does not exist)">Valhalla</a></li>
 <li><a href="/index.php?title=Help/Value&amp;action=edit&amp;redlink=1" class="new" title="Help/Value (page does not exist)">Value</a></li>
+<li><a href="./Help-Variable" title="Help/Variable">Variable</a></li>
 <li><a href="/index.php?title=Help/Ventriloquate&amp;action=edit&amp;redlink=1" class="new" title="Help/Ventriloquate (page does not exist)">Ventriloquate</a></li>
 <li><a href="/index.php?title=Help/Voulge&amp;action=edit&amp;redlink=1" class="new" title="Help/Voulge (page does not exist)">Voulge</a></li>
 <li><a href="/index.php?title=Help/Wake&amp;action=edit&amp;redlink=1" class="new" title="Help/Wake (page does not exist)">Wake</a></li>
