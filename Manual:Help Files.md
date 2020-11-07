@@ -279,7 +279,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Fighterskills&amp;action=edit&amp;redlink=1" class="new" title="Help/Fighterskills (page does not exist)">Fighterskills</a></li>
 <li><a href="/index.php?title=Help/Fighterweapons&amp;action=edit&amp;redlink=1" class="new" title="Help/Fighterweapons (page does not exist)">Fighterweapons</a></li>
 <li><a href="/index.php?title=Help/Fightingstaff&amp;action=edit&amp;redlink=1" class="new" title="Help/Fightingstaff (page does not exist)">Fightingstaff</a></li>
-<li><a href="/index.php?title=Help/Filching&amp;action=edit&amp;redlink=1" class="new" title="Help/Filching (page does not exist)">Filching</a></li>
+<li><a href="./Help-Filching" title="Help/Filching">Filching</a></li>
 <li><a href="/index.php?title=Help/Fill&amp;action=edit&amp;redlink=1" class="new" title="Help/Fill (page does not exist)">Fill</a></li>
 <li><a href="/index.php?title=Help/Finalrest&amp;action=edit&amp;redlink=1" class="new" title="Help/Finalrest (page does not exist)">Finalrest</a></li>
 <li><a href="/index.php?title=Help/Findpath&amp;action=edit&amp;redlink=1" class="new" title="Help/Findpath (page does not exist)">Findpath</a></li>
@@ -525,14 +525,14 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Paththi&amp;action=edit&amp;redlink=1" class="new" title="Help/Paththi (page does not exist)">Paththi</a></li>
 <li><a href="/index.php?title=Help/Payment&amp;action=edit&amp;redlink=1" class="new" title="Help/Payment (page does not exist)">Payment</a></li>
 <li><a href="/index.php?title=Help/Peace&amp;action=edit&amp;redlink=1" class="new" title="Help/Peace (page does not exist)">Peace</a></li>
-<li><a href="/index.php?title=Help/Peeking&amp;action=edit&amp;redlink=1" class="new" title="Help/Peeking (page does not exist)">Peeking</a></li>
+<li><a href="./Help-Peeking" title="Help/Peeking">Peeking</a></li>
 <li><a href="/index.php?title=Help/Pe&amp;action=edit&amp;redlink=1" class="new" title="Help/Pe (page does not exist)">Pe</a></li>
 <li><a href="/index.php?title=Help/Personalemail&amp;action=edit&amp;redlink=1" class="new" title="Help/Personalemail (page does not exist)">Personalemail</a></li>
 <li><a href="/index.php?title=Help/Personality&amp;action=edit&amp;redlink=1" class="new" title="Help/Personality (page does not exist)">Personality</a></li>
 <li><a href="/index.php?title=Help/Petrify&amp;action=edit&amp;redlink=1" class="new" title="Help/Petrify (page does not exist)">Petrify</a></li>
 <li><a href="/index.php?title=Help/Pibag&amp;action=edit&amp;redlink=1" class="new" title="Help/Pibag (page does not exist)">Pibag</a></li>
 <li><a href="/index.php?title=Help/Picklock&amp;action=edit&amp;redlink=1" class="new" title="Help/Picklock (page does not exist)">Picklock</a></li>
-<li><a href="/index.php?title=Help/Pickpockets&amp;action=edit&amp;redlink=1" class="new" title="Help/Pickpockets (page does not exist)">Pickpockets</a></li>
+<li><a href="./Help-Pickpockets" title="Help/Pickpockets">Pickpockets</a></li>
 <li><a href="/index.php?title=Help/Pike&amp;action=edit&amp;redlink=1" class="new" title="Help/Pike (page does not exist)">Pike</a></li>
 <li><a href="/index.php?title=Help/Pillar&amp;action=edit&amp;redlink=1" class="new" title="Help/Pillar (page does not exist)">Pillar</a></li>
 <li><a href="/index.php?title=Help/Pilum&amp;action=edit&amp;redlink=1" class="new" title="Help/Pilum (page does not exist)">Pilum</a></li>
@@ -693,7 +693,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Stats&amp;action=edit&amp;redlink=1" class="new" title="Help/Stats (page does not exist)">Stats</a></li>
 <li><a href="/index.php?title=Help/Statue&amp;action=edit&amp;redlink=1" class="new" title="Help/Statue (page does not exist)">Statue</a></li>
 <li><a href="/index.php?title=Help/Status&amp;action=edit&amp;redlink=1" class="new" title="Help/Status (page does not exist)">Status</a></li>
-<li><a href="/index.php?title=Help/Stealing&amp;action=edit&amp;redlink=1" class="new" title="Help/Stealing (page does not exist)">Stealing</a></li>
+<li><a href="./Help-Stealing" title="Help/Stealing">Stealing</a></li>
 <li><a href="/index.php?title=Help/Steed&amp;action=edit&amp;redlink=1" class="new" title="Help/Steed (page does not exist)">Steed</a></li>
 <li><a href="/index.php?title=Help/Stiletto&amp;action=edit&amp;redlink=1" class="new" title="Help/Stiletto (page does not exist)">Stiletto</a></li>
 <li><a href="/index.php?title=Help/Stinkingbreath&amp;action=edit&amp;redlink=1" class="new" title="Help/Stinkingbreath (page does not exist)">Stinkingbreath</a></li>
