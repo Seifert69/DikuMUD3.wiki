@@ -89,6 +89,8 @@
          The unique database name (in the zone) for this unit.
       'nameidx'      :string (RO)
          The unique database zone name for this unit.
+      'symname'      : string (RO)
+         The concatenated nameidx@zoneidx to make it easier to use IRL
       'idx'      :integer (RO)
          The unique database index (in the zone) for this unit.
          This provides a smart alternative to check for zoneidx
