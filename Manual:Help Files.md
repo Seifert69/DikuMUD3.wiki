@@ -557,7 +557,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Pray&amp;action=edit&amp;redlink=1" class="new" title="Help/Pray (page does not exist)">Pray</a></li>
 <li><a href="/index.php?title=Help/Priests&amp;action=edit&amp;redlink=1" class="new" title="Help/Priests (page does not exist)">Priests</a></li>
 <li><a href="/index.php?title=Help/Professions&amp;action=edit&amp;redlink=1" class="new" title="Help/Professions (page does not exist)">Professions</a></li>
-<li><a href="/index.php?title=Help/Promptcolors&amp;action=edit&amp;redlink=1" class="new" title="Help/Promptcolors (page does not exist)">Promptcolors</a></li>
+<li><a href="./Help-Promptcolors" title="Help/Promptcolors">Promptcolors</a></li>
 <li><a href="./Help-Protected" title="Help/Protected">Protected</a></li>
 <li><a href="/index.php?title=Help/Protectionfromevil&amp;action=edit&amp;redlink=1" class="new" title="Help/Protectionfromevil (page does not exist)">Protectionfromevil</a></li>
 <li><a href="/index.php?title=Help/Protectionfromgood&amp;action=edit&amp;redlink=1" class="new" title="Help/Protectionfromgood (page does not exist)">Protectionfromgood</a></li>
