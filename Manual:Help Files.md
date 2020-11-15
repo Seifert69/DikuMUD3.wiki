@@ -73,7 +73,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="./Help-Bravemode" title="Help/Bravemode">Bravemode</a></li>
 <li><a href="./Help-Break" title="Help/Break">Break</a></li>
 <li><a href="/index.php?title=Help/Bribe&amp;action=edit&amp;redlink=1" class="new" title="Help/Bribe (page does not exist)">Bribe</a></li>
-<li><a href="/index.php?title=Help/Brief&amp;action=edit&amp;redlink=1" class="new" title="Help/Brief (page does not exist)">Brief</a></li>
+<li><a href="./Help-Brief" title="Help/Brief">Brief</a></li>
 <li><a href="/index.php?title=Help/Brimstone&amp;action=edit&amp;redlink=1" class="new" title="Help/Brimstone (page does not exist)">Brimstone</a></li>
 <li><a href="/index.php?title=Help/Broadsword&amp;action=edit&amp;redlink=1" class="new" title="Help/Broadsword (page does not exist)">Broadsword</a></li>
 <li><a href="/index.php?title=Help/Brownies&amp;action=edit&amp;redlink=1" class="new" title="Help/Brownies (page does not exist)">Brownies</a></li>
@@ -102,7 +102,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Cdemote&amp;action=edit&amp;redlink=1" class="new" title="Help/Cdemote (page does not exist)">Cdemote</a></li>
 <li><a href="/index.php?title=Help/Cdeposit&amp;action=edit&amp;redlink=1" class="new" title="Help/Cdeposit (page does not exist)">Cdeposit</a></li>
 <li><a href="/index.php?title=Help/Cequipment&amp;action=edit&amp;redlink=1" class="new" title="Help/Cequipment (page does not exist)">Cequipment</a></li>
-<li><a href="/index.php?title=Help/Change&amp;action=edit&amp;redlink=1" class="new" title="Help/Change (page does not exist)">Change</a></li>
+<li><a href="./Help-Change" title="Help/Change">Change</a></li>
 <li><a href="/index.php?title=Help/Channeling&amp;action=edit&amp;redlink=1" class="new" title="Help/Channeling (page does not exist)">Channeling</a></li>
 <li><a href="/index.php?title=Help/Channels&amp;action=edit&amp;redlink=1" class="new" title="Help/Channels (page does not exist)">Channels</a></li>
 <li><a href="/index.php?title=Help/Chargestaff&amp;action=edit&amp;redlink=1" class="new" title="Help/Chargestaff (page does not exist)">Chargestaff</a></li>
@@ -623,7 +623,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Say&amp;action=edit&amp;redlink=1" class="new" title="Help/Say (page does not exist)">Say</a></li>
 <li><a href="/index.php?title=Help/Scan&amp;action=edit&amp;redlink=1" class="new" title="Help/Scan (page does not exist)">Scan</a></li>
 <li><a href="/index.php?title=Help/Scimitar&amp;action=edit&amp;redlink=1" class="new" title="Help/Scimitar (page does not exist)">Scimitar</a></li>
-<li><a href="/index.php?title=Help/Score&amp;action=edit&amp;redlink=1" class="new" title="Help/Score (page does not exist)">Score</a></li>
+<li><a href="./Help-Score" title="Help/Score">Score</a></li>
 <li><a href="/index.php?title=Help/Scripts&amp;action=edit&amp;redlink=1" class="new" title="Help/Scripts (page does not exist)">Scripts</a></li>
 <li><a href="/index.php?title=Help/Scrolluse&amp;action=edit&amp;redlink=1" class="new" title="Help/Scrolluse (page does not exist)">Scrolluse</a></li>
 <li><a href="/index.php?title=Help/Search&amp;action=edit&amp;redlink=1" class="new" title="Help/Search (page does not exist)">Search</a></li>
