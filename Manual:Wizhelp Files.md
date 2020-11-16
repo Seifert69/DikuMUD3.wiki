@@ -1,8 +1,8 @@
-<div class="mw-parser-output"><p>This section is experimental. Trying to see if we can manage game help files via the Wiki.
-</p><p>The help files here will be used in Valhalla as well. As such they mostly represents MUD commands and common areas.
+<div class="mw-parser-output"><p>This section contains a link to each help-topic in the MUD wizhelp command.
+</p><p>This means that editing the pages below will, after a sync job, end up in the wizhelp on the MUD.
 </p><p>Right now the curly brackets used like this {help topics} will get converted by the script so
 that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;help topics&lt;/a&gt;.
-</p><p>Instructions to pull the help pages into your MUD server will be written here.
+</p><p>To sync these pages with the MUD run the script in vme/etc/help/fetchallwizpages.sh
 </p>
 <ul><li><a href="./Wizhelp-Advance" title="Wizhelp/Advance">Advance</a></li>
 <li><a href="./Wizhelp-At" title="Wizhelp/At">At</a></li>
@@ -50,7 +50,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Wizhelp/Title&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Title (page does not exist)">Title</a></li>
 <li><a href="/index.php?title=Wizhelp/Transfer&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Transfer (page does not exist)">Transfer</a></li>
 <li><a href="/index.php?title=Wizhelp/Users&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Users (page does not exist)">Users</a></li>
-<li><a href="/index.php?title=Wizhelp/Wedit&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Wedit (page does not exist)">Wedit</a></li>
+<li><a href="./Wizhelp-Wedit" title="Wizhelp/Wedit">Wedit</a></li>
 <li><a href="/index.php?title=Wizhelp/Where&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Where (page does not exist)">Where</a></li>
 <li><a href="/index.php?title=Wizhelp/Wiz&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Wiz (page does not exist)">Wiz</a></li>
 <li><a href="/index.php?title=Wizhelp/Wizhelp&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Wizhelp (page does not exist)">Wizhelp</a></li>
