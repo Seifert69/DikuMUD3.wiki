@@ -186,7 +186,8 @@
  <a href="./Manual:DIL-Manual-change-speed()" title="Manual:DIL Manual/change speed()">change_speed()</a>
  <a href="./Manual:DIL-Manual-transfermoney()" title="Manual:DIL Manual/transfermoney()">transfermoney()</a>
  <a href="./Manual:DIL-Manual-set-fighting()" title="Manual:DIL Manual/set fighting()">set_fighting()</a>
- <a href="./Manual:DIL-Manual-setweight()" title="Manual:DIL Manual/setweight()">setweight()</a>
+ <a href="./Manual:DIL-Manual-set-weight-base" title="Manual:DIL Manual/set weight base">set_weight_base()</a>
+ <a href="./Manual:DIL-Manual-set-weight" title="Manual:DIL Manual/set weight">set_weight()</a>
  <a href="./Manual:DIL-Manual-setbright()" title="Manual:DIL Manual/setbright()">setbright()</a>
  <a href="./Manual:DIL-Manual-log()" title="Manual:DIL Manual/log()">log()</a>
  <a href="./Manual:DIL-Manual-send()" title="Manual:DIL Manual/send()">send()</a>

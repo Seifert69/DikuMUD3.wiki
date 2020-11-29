@@ -1,4 +1,10 @@
 <div class="mw-parser-output"><h1><span id="setweight(_u_:_unitptr,_i_:_integer_)"></span><span class="mw-headline" id="setweight.28_u_:_unitptr.2C_i_:_integer_.29">setweight( u&#160;: unitptr, i&#160;: integer )</span></h1>
+<p>OBSOLETE.
+</p><p>Superseeded by
+</p>
+<pre> set_weight_base
+ set_weight
+</pre>
 <p><b> Parameters </b>
 </p>
 <pre> u&#160;: the unit on which you wish to alter the weight.
