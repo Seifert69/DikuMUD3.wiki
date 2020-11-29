@@ -15,6 +15,7 @@
 <li class="toclevel-1"><a href="#Fields"><span class="tocnumber">10</span> <span class="toctext">Fields</span></a></li>
 <li class="toclevel-1"><a href="#Built-In-Functions"><span class="tocnumber">11</span> <span class="toctext">Built-In Functions:</span></a></li>
 <li class="toclevel-1"><a href="#Built-In-Procedures"><span class="tocnumber">12</span> <span class="toctext">Built-In Procedures:</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">13</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -5059,20 +5060,31 @@ dilend
 </pre>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bpsetweight"></span>
+<h1><span id="setweight(_u_:_unitptr,_i_:_integer_)"></span><span class="mw-headline" id="setweight.28_u_:_unitptr.2C_i_:_integer_.29">setweight( u&#160;: unitptr, i&#160;: integer )</span></h1>
+<p><b> Parameters </b>
 </p>
-<pre>setweight( u&#160;: unitptr, i&#160;: integer )
-   u&#160;: the unit on which you wish to alter the weight.
-   i&#160;: the new weight
+<pre> u&#160;: the unit on which you wish to alter the weight.
+ i&#160;: the new total weight
 </pre>
-<pre>   This is needed on for example drink-containers. I.e. if you wish to
-   remove or add some liquid, you must also adjust the weight of the
-   container, or you will mess up things.
+<p><b> Description </b>
+Use this procedure on for example drink-containers if you wish to
+remove or add some liquid. This function will ensure the base-weight
+is unchanged, and that the weight of the unit is altered according to
+the integer i (positive or negative). To ensure weight consistency this
+procedure also adjusts the weight of all units outside the altered unit.
+</p><p>For example in this hierarchy
+</p>
+<pre> room
+   npc
+   pc
+     bottle (b:1)
 </pre>
-<pre>---~---~---~---~---~---~---~---~---
-</pre>
-<p><br />
+<p>Setting the bottle to 5 will add 4 liquid weight to the bottle and
+keep the base weight at 1. The pc and the room as well (npc remains unchanged)
+</p><p>IMPORTANT: Code review needed here. It looks like its a mess and we need one
+function to change the base weight, and one function to change the contents
+weight (e.g. adding liquids to a bottle).
+</p><p><br />
 <span id="bpsetbright"></span>
 </p>
 <pre>setbright( u&#160;: unitptr, i&#160;: integer )
