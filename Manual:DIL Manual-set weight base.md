@@ -1,8 +1,8 @@
-<div class="mw-parser-output"><h1><span id="set_weight_base(_u_:_unitptr,_i_:_integer_)"></span><span class="mw-headline" id="set_weight_base.28_u_:_unitptr.2C_i_:_integer_.29">set_weight_base( u&#160;: unitptr, i&#160;: integer )</span></h1>
+<div class="mw-parser-output"><h1><span id="set_weight_base(_u_:_unitptr,_lbs_:_integer_)"></span><span class="mw-headline" id="set_weight_base.28_u_:_unitptr.2C_lbs_:_integer_.29">set_weight_base( u&#160;: unitptr, lbs&#160;: integer )</span></h1>
 <p><b> Parameters </b>
 </p>
 <pre> u&#160;: the unit on which you wish to alter the weight.
- i&#160;: the new base weight
+ lbs&#160;: the new base weight in lbs (½ kg)
 </pre>
 <p><b> Description </b>
 Use this procedure to set a unit's base weight. This function will
