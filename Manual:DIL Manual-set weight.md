@@ -7,4 +7,8 @@
 <p><b> Description </b>
 Use this procedure on a unit to change it's weight (not the base
 weight).
-</p></div>
+</p><p><br />
+See also:
+</p>
+<pre> <a href="./Manual:DIL-Manual-set-weight-base" title="Manual:DIL Manual/set weight base">set_weight_base()</a>
+</pre></div>

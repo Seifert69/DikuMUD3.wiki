@@ -9,4 +9,7 @@ Use this procedure to set a unit's base weight. This function will
 ensure the base-weight is set to the new value. To ensure weight 
 consistency this procedure also adjusts the weight of all units outside
 the altered unit.
-</p></div>
+</p><p>See also:
+</p>
+<pre> &gt; <a href="./Manual:DIL-Manual-set-weight" title="Manual:DIL Manual/set weight">set_weight()</a>
+</pre></div>
