@@ -58,6 +58,6 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Wizhelp/Wizlock&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Wizlock (page does not exist)">Wizlock</a></li>
 <li><a href="/index.php?title=Wizhelp/Wizsocials&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Wizsocials (page does not exist)">Wizsocials</a></li>
 <li><a href="/index.php?title=Wizhelp/Wpath&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Wpath (page does not exist)">Wpath</a></li>
-<li><a href="/index.php?title=Wizhelp/Wstat&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Wstat (page does not exist)">Wstat</a></li>
+<li><a href="./Wizhelp-Wstat" title="Wizhelp/Wstat">Wstat</a></li>
 <li><a href="/index.php?title=Wizhelp/Wtimewarp&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Wtimewarp (page does not exist)">Wtimewarp</a></li>
 <li><a href="/index.php?title=Wizhelp/Zap&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Zap (page does not exist)">Zap</a></li></ul></div>
