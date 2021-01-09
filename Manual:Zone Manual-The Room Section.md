@@ -444,33 +444,19 @@
 	just make the acts as if the items were in the room.
 </p>
 <dl><dt>Exits</dt>
-<dd>Every room has ten possible exits; North, East, South, West, Northeast,</dd></dl>
-<p>	Southeast, Southwest, Northwest, Up and Down. To
-	enable mobile use of these commands, you must specify these exits as outlined
-	below:
-</p>
-<pre>	exit &lt;direction&gt; [to &lt;destination&gt;] [open {&lt;infoflags&gt;}]
-	[key &lt;keyname&gt;] [keyword {&lt;keywords&gt;}] descr &lt;description&gt; ;
+<dd>Every room has ten possible exits; North, East, South, West, Northeast, Southeast, Southwest, Northwest, Up and Down. To enable mobile use of these commands, you must specify these exits as outlined below:</dd></dl>
+<pre> exit &lt;direction&gt; [to &lt;destination&gt;] [open {&lt;infoflags&gt;}]
+ [key &lt;keyname&gt;] [keyword {&lt;keywords&gt;}] descr &lt;description&gt;&#160;;&lt;/nowiki&gt;
 </pre>
 <dl><dt>exit &lt;directions&gt;</dt>
-<dd>Is the direction the exit leads, ie. one of north, south ..</dd></dl>
-<p>	  up, down.
-</p>
-<dl><dt>to &lt;destinations&gt;</dt></dl>
-<ul><li class="mw-empty-elt"></li></ul>
-<p>	The symbolic reference to the room, you want this exit
-	  to lead to. If you reference a room within another zone, post pend the name
-	  with @&lt;zone name&gt;
-</p>
-<pre>	  to myotherroom
-
-	  to hisotherroom@hiszone
+<dd>Is the direction the exit leads, ie. one of north, south .. up, down.</dd>
+<dt>to &lt;destinations&gt;</dt>
+<dd>The symbolic reference to the room, you want this exit to lead to. If you reference a room within another zone, post pend the name with @&lt;zone name&gt;</dd></dl>
+<pre> to myotherroom
+ to hisotherroom@hiszone&lt;/nowiki&gt;
 </pre>
-<dl><dt>open &lt;info flags&gt;</dt></dl>
-<ul><li class="mw-empty-elt"></li></ul>
-<p>	These flags describe the state of the door.  The following is the
-	list of possible door flags.
-</p>
+<dl><dt>open &lt;info flags&gt;</dt>
+<dd>These flags describe the state of the door.  The following is the list of possible door flags.</dd></dl>
 <dl><dt>EX_OPEN_CLOSE</dt>
 <dd>Set this if you can open and close this exit, be it a door, gate or otherwise.</dd>
 <dt>EX_CLOSED</dt>
@@ -486,19 +472,15 @@
 <dl><dt>EX_PICK_PROOF</dt>
 <dd>Using this flag renders the 'pick' skill and 'unlock' spell un useable on the lock of this exit.</dd>
 <dt>EX_HIDDEN</dt>
-<dd>If this bit is set, the exit is hidden until the mobile has successfully searched for it, using the 'search'-command.</dd></dl>
-<dl><dt>key &lt;keyname&gt;</dt>
+<dd>If this bit is set, the exit is hidden until the mobile has successfully searched for it, using the 'search'-command.</dd>
+<dt>key &lt;keyname&gt;</dt>
 <dd>The symbolic name of a key object used for unlocking this exit.</dd></dl>
-<pre>		key mykey@myzone
+<pre> key mykey@myzone&lt;/nowiki&gt;
 </pre>
 <dl><dt>keyword { &lt;stringlist&gt; }</dt>
-<dd>This stringlist holds all the names of the exit,</dd></dl>
-<p>	you specify to manipulate the exit. If the exit is
-	  hidden exit, these are the keywords the mobile can search for.
-</p>
-<pre>	keyword {"wooden door","door"}
-
-	keyword {"hidden door","door","hatch","floor"}
+<dd>This stringlist holds all the names of the exit, you specify to manipulate the exit. If the exit is hidden exit, these are the keywords the mobile can search for.</dd></dl>
+<pre> keyword {"wooden door","door"}
+ keyword {"hidden door","door","hatch","floor"}&lt;/nowiki&gt;
 </pre>
 <dl><dt>descr &lt;description&gt;</dt>
 <dd>This string is the description of what you see if you look in the direction of the exit.</dd></dl>

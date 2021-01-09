@@ -14,6 +14,7 @@
  <a href="./Manual:Zone-Manual-The-Room-Section" title="Manual:Zone Manual/The Room Section">The Room Section</a>
        <a href="./Manual:Zone-Manual-The-Room-Section#Description-of-room-fields" title="Manual:Zone Manual/The Room Section">Description of room fields</a>
        <a href="./Manual:Zone-Manual-The-Room-Section-Building-your-first-room" title="Manual:Zone Manual/The Room Section/Building your first room">Building your first room</a>
+       <a href="./Manual:Zone-Manual-The-Room-Section-Climbing" title="Manual:Zone Manual/The Room Section/Climbing">Climbing</a>
        <a href="./Manual:Zone-Manual-The-Room-Section-Compiling-and-debugging-your-first-room" title="Manual:Zone Manual/The Room Section/Compiling and debugging your first room">Compiling and debugging your first room</a>
        <a href="./Manual:Zone-Manual-The-Room-Section-DIL-functions-for-rooms" title="Manual:Zone Manual/The Room Section/DIL functions for rooms">DIL functions for rooms</a>
        <a href="./Manual:Zone-Manual-The-Room-Section-A-more-complex-set-of-rooms" title="Manual:Zone Manual/The Room Section/A more complex set of rooms">A more complex set of rooms</a>

@@ -200,6 +200,7 @@
  <a href="./Manual:DIL-Manual-interrupt()" title="Manual:DIL Manual/interrupt()">interrupt()</a>
  <a href="./Manual:DIL-Manual-clear()" title="Manual:DIL Manual/clear()">clear()</a>
  <a href="./Manual:DIL-Manual-on-activation()" title="Manual:DIL Manual/on activation()">on_activation()</a>
+ <a href="./Manual:DIL-Manual-shell()" title="Manual:DIL Manual/shell()">shell()</a>
 </pre>
 <p><a href="./Manual:DIL-Manual-Ending-Notes" title="Manual:DIL Manual/Ending Notes">Ending Notes</a>
 </p></div>

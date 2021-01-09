@@ -27,32 +27,6 @@
 <pre>	dilcopy death_room@function(4*60,60,
 	"Flames shoot up from the floor burning your butt.");
 </pre>
-<dl><dt>Climb</dt>
-<dd>This special DIL is used for the climb skill and should be set on stationary objects (stationary mast, robe, tree, wall, etc). The</dd></dl>
-<p>	     'difficulty' is the skill-amount required to climb. A skill of 100
-	     would be a 50% chance for the expert thief / climber. The 'damage'
-	     is how much damage is given if you fail to climb the object. When
-	     you fail, you "fall" to the 'destination', so you can make gravity
-	     work correctly. The destination can be the same room in which you
-	     started but it doesn't have to be. The 'direction' is the direction
-	     in which you want the person to have to climb enclosed in quotes.
-</p><p>		 	 With all this in mind the following is the DIL definition and
-	an example use of it.
-</p>
-<pre>	//DIL definition
-	dilbegin climb(destination:string, difficulty:integer,
-	                damage:integer,direction:integer);
-
-	//Example use of Climb
-	dilcopy climb@function("deck@ship", 17, 20, "up");
-</pre>
-<p>We should note here, if you wanted the person to have to climb
-	back down you will need to put a climb DIL on the room you are climbing
-	too that has the "down" directory as an argument.  This DIL also allows
-	you to link two rooms not linked by normal directions but we
-	suggest you should think before doing this because it may not make sense to not
-	have a link between the two places.
-</p>
 <dl><dt>Force move</dt>
 <dd>This function allows you to move a player or NPC from a room to another room with out having the player or NPC type or do anything.</dd></dl>
 <p>	The following is the definition of the force move DIL

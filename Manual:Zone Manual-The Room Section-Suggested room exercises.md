@@ -11,7 +11,6 @@
 	eight of the rooms to each of the other rooms.  This means each room
 	should have seven exits.  If you were to map this it would look like a
 	cube marked with 'X' on the sides.
-</p><p>	4.Make a 3 room cliff that uses the climb DIL function to climb from the bottom to top.
 </p>
 <div style="padding-top: 30px; padding-bottom: 20px; text-align: left;float:left;width:50%;"><a href="./Manual:Zone-Manual-The-Room-Section-Putting-the-rooms-together" title="Manual:Zone Manual/The Room Section/Putting the rooms together">Previous: Putting the rooms together</a></div>
 <div style="padding-top: 30px; padding-bottom: 20px; text-align: right;float:right;width:50%;"><a href="./Manual:Zone-Manual-The-NPC-Section" title="Manual:Zone Manual/The NPC Section">Next: The NPC Section</a></div></div>
