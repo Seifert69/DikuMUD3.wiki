@@ -9,4 +9,5 @@
 <p>This command would execute the vme/bin/allow/gh binary with the parameters shown above.
 If rc is zero then the thread was created successfully. But you wont know if the binary
 was executed (the server doesn't wait for it to finish).
+</p><p>Using shell() you cannot directly execute any commands outside the allow/ directory.
 </p></div>
