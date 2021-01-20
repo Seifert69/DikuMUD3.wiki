@@ -117,6 +117,7 @@
  <a href="./Manual:DIL-Manual-filesize()" title="Manual:DIL Manual/filesize()">filesize()</a>
  <a href="./Manual:DIL-Manual-findroom()" title="Manual:DIL Manual/findroom()">findroom()</a>
  <a href="./Manual:DIL-Manual-findsymbolic()" title="Manual:DIL Manual/findsymbolic()">findsymbolic()</a>
+ <a href="./Manual:DIL-Manual-findsymname()" title="Manual:DIL Manual/findsymname()">findsymname()</a>
  <a href="./Manual:DIL-Manual-getword()" title="Manual:DIL Manual/getword()">getword()</a>
  <a href="./Manual:DIL-Manual-getwords()" title="Manual:DIL Manual/getwords()">getwords()</a>
  <a href="./Manual:DIL-Manual-ghead()" title="Manual:DIL Manual/ghead()">ghead()</a>

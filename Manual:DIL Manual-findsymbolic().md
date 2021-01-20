@@ -15,8 +15,6 @@
    Norway.  It will NOT locate rooms, for the only reason that findroom is a
    lot more efficient.
 </pre>
-<p><br />
-</p>
 <pre>unitptr findsymbolic ( u&#160;: unitptr, s&#160;: string, i&#160;: integer )
    u&#160;: Search is relative to this unit.
    s&#160;: Symbolic name of the NPC or Object to find.
