@@ -1,7 +1,4 @@
-<div class="mw-parser-output"><p><br />
-<span id="unit"></span>
-</p>
-<pre><b>The unitptr has the following fields:</b>
+<div class="mw-parser-output"><pre><b>The unitptr has the following fields:</b>
 </pre>
 <pre>   unitptr:
       'names'        :stringlist (RW)
@@ -92,12 +89,13 @@
       'symname'      : string (RO)
          The concatenated nameidx@zoneidx to make it easier to use IRL
       'idx'      :integer (RO)
-         The unique database index (in the zone) for this unit.
-         This provides a smart alternative to check for zoneidx
-         and nameidx. Thus if (u1.idx == u2.idx) then
-         (u1.nameidx == u2.nameidx) and (u1.zoneidx == u2.zoneidx).
-         Be warned, this value change between each reboot, so do not
-         count on it for purposes of saving.
+         Constant ID for players and for non-PCs it is the memory pointer
+         converted to an integer. If there are 50 cityguards, you can use
+         the idx to figure out which one you're looking for. Use 
+         findsymbolic(#,#) to quickly find precisely a unit matching a 
+         symbolic name and an idx. 
+         Be warned, this value change between each reboot, except for players, so do not
+         count on it for purposes of persistence across reboots.
       'zone'         :string (RO)
          The name of the zone the unit is in.
       'type'         :integer (RO)

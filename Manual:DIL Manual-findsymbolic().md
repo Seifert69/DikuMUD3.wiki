@@ -32,4 +32,26 @@ different pot, not belonging to Haon-Dor but to some other zone.  If she
 instead locates it using findsymbolic(self, "pot@haon_dor", FIND_UNIT_IN_ME)
 she would be certain that it is in fact her own cooking pot that she is
 carrying around, and not some other pot from a Joe Blow's zone.
-</p></div>
+</p><p><br />
+</p>
+<pre>unitptr findsymbolic ( s&#160;: string, idx&#160;: integer )
+   s&#160;: Symbolic name of the unit to find (player, room, object, NPC)
+   idx&#160;: is the index to match (find precisely the right city guard), see unitptr.idx
+   return: A pointer to an instance of the unit, or null.
+   Example: findsymbolic("guard@midgaard", 71262816721)
+</pre>
+<p>This routine helps you find a precise unique unit in the world. So imagine a
+bounty hunter. Locks on a city guard that has committed a crime. Because you
+cannot secure a unitptr not in your local environment how can you find the right
+cityguard in a city of 100? So when you first catch the unit, store its symname and 
+idx. The use this function to retrieve it again. For players it will find the online
+player regardless of the idx.
+</p><p>Example:
+</p>
+<pre> // Presume target is pointing to a particular cityguard
+ s&#160;:= target.symname; // Save the symbolic name
+ i&#160;:= target.idx;
+ // Do stuff. Wake up 9 hours later. Find the target again like this:
+ target&#160;:= findsymbolic(s, i);
+ // and if the guard is still alive you'll get your pointer back.
+</pre></div>

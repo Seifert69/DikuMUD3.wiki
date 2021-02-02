@@ -430,11 +430,7 @@ dilend
 <p><br />
 </p>
 <pre>---~---~---~---~---~---~---~---~---
-</pre>
-<p><br />
-<span id="unit"></span>
-</p>
-<pre><b>The unitptr has the following fields:</b>
+<b>The unitptr has the following fields:</b>
 </pre>
 <pre>   unitptr:
       'names'        :stringlist (RW)
@@ -525,12 +521,13 @@ dilend
       'symname'      : string (RO)
          The concatenated nameidx@zoneidx to make it easier to use IRL
       'idx'      :integer (RO)
-         The unique database index (in the zone) for this unit.
-         This provides a smart alternative to check for zoneidx
-         and nameidx. Thus if (u1.idx == u2.idx) then
-         (u1.nameidx == u2.nameidx) and (u1.zoneidx == u2.zoneidx).
-         Be warned, this value change between each reboot, so do not
-         count on it for purposes of saving.
+         Constant ID for players and for non-PCs it is the memory pointer
+         converted to an integer. If there are 50 cityguards, you can use
+         the idx to figure out which one you're looking for. Use 
+         findsymbolic(#,#) to quickly find precisely a unit matching a 
+         symbolic name and an idx. 
+         Be warned, this value change between each reboot, except for players, so do not
+         count on it for purposes of persistence across reboots.
       'zone'         :string (RO)
          The name of the zone the unit is in.
       'type'         :integer (RO)
@@ -1741,9 +1738,6 @@ cleared whenever there is a possibility that they are rendered unusable.
 <td><a href="./Manual:DIL-Manual-string" title="Manual:DIL Manual/string">string</a></td>
 <td>string of text
 </td></tr></tbody></table>
-<p><br />
-<span id="unit"></span>
-</p>
 <pre><b>The unitptr has the following fields:</b>
 </pre>
 <pre>   unitptr:
@@ -1835,12 +1829,13 @@ cleared whenever there is a possibility that they are rendered unusable.
       'symname'      : string (RO)
          The concatenated nameidx@zoneidx to make it easier to use IRL
       'idx'      :integer (RO)
-         The unique database index (in the zone) for this unit.
-         This provides a smart alternative to check for zoneidx
-         and nameidx. Thus if (u1.idx == u2.idx) then
-         (u1.nameidx == u2.nameidx) and (u1.zoneidx == u2.zoneidx).
-         Be warned, this value change between each reboot, so do not
-         count on it for purposes of saving.
+         Constant ID for players and for non-PCs it is the memory pointer
+         converted to an integer. If there are 50 cityguards, you can use
+         the idx to figure out which one you're looking for. Use 
+         findsymbolic(#,#) to quickly find precisely a unit matching a 
+         symbolic name and an idx. 
+         Be warned, this value change between each reboot, except for players, so do not
+         count on it for purposes of persistence across reboots.
       'zone'         :string (RO)
          The name of the zone the unit is in.
       'type'         :integer (RO)
@@ -3100,6 +3095,29 @@ instead locates it using findsymbolic(self, "pot@haon_dor", FIND_UNIT_IN_ME)
 she would be certain that it is in fact her own cooking pot that she is
 carrying around, and not some other pot from a Joe Blow's zone.
 </p><p><br />
+</p>
+<pre>unitptr findsymbolic ( s&#160;: string, idx&#160;: integer )
+   s&#160;: Symbolic name of the unit to find (player, room, object, NPC)
+   idx&#160;: is the index to match (find precisely the right city guard), see unitptr.idx
+   return: A pointer to an instance of the unit, or null.
+   Example: findsymbolic("guard@midgaard", 71262816721)
+</pre>
+<p>This routine helps you find a precise unique unit in the world. So imagine a
+bounty hunter. Locks on a city guard that has committed a crime. Because you
+cannot secure a unitptr not in your local environment how can you find the right
+cityguard in a city of 100? So when you first catch the unit, store its symname and 
+idx. The use this function to retrieve it again. For players it will find the online
+player regardless of the idx.
+</p><p>Example:
+</p>
+<pre> // Presume target is pointing to a particular cityguard
+ s&#160;:= target.symname; // Save the symbolic name
+ i&#160;:= target.idx;
+ // Do stuff. Wake up 9 hours later. Find the target again like this:
+ target&#160;:= findsymbolic(s, i);
+ // and if the guard is still alive you'll get your pointer back.
+</pre>
+<p><br />
 <span id="bfgword"></span>
 </p>
 <pre>string getword ( var s&#160;: string )
