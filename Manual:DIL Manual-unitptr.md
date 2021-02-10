@@ -1,4 +1,5 @@
-<div class="mw-parser-output"><pre><b>The unitptr has the following fields:</b>
+<div class="mw-parser-output"><h1><span class="mw-headline" id="unitptr">unitptr</span></h1>
+<pre><b>The unitptr has the following fields:</b>
 </pre>
 <pre>   unitptr:
       'names'        :stringlist (RW)
@@ -103,4 +104,12 @@
       'loadcount'    :integer (RO)
          Returns the number of units loaded in the game
          of this definition (zoneidx,nameidx / idx)
+</pre>
+<h2><span class="mw-headline" id="Char">Char</span></h2>
+<p>If the unitptr.type == UNIT_ST_PC or UNIT_ST_NPC then you can use these flags:
+</p>
+<pre>      'master'         :unitptr (RW)
+         The unitptr to the master that this CHAR is following. See also <a href="./Manual:DIL-Manual-follow()" title="Manual:DIL Manual/follow()">follow()</a>
+</pre>
+<pre>      ... And a whole slew of other fields.
 </pre></div>

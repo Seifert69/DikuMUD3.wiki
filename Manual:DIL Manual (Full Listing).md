@@ -5,17 +5,34 @@
 <ul>
 <li class="toclevel-1"><a href="#Making-a-program"><span class="tocnumber">1</span> <span class="toctext">Making a program:</span></a></li>
 <li class="toclevel-1"><a href="#Data-Types"><span class="tocnumber">2</span> <span class="toctext">Data Types:</span></a></li>
-<li class="toclevel-1"><a href="#Messages"><span class="tocnumber">3</span> <span class="toctext">Messages:</span></a></li>
-<li class="toclevel-1"><a href="#Built-in-Variables"><span class="tocnumber">4</span> <span class="toctext">Built-in Variables:</span></a></li>
-<li class="toclevel-1"><a href="#DIL-constructs"><span class="tocnumber">5</span> <span class="toctext">DIL constructs:</span></a></li>
-<li class="toclevel-1"><a href="#Assignment"><span class="tocnumber">6</span> <span class="toctext">Assignment:</span></a></li>
-<li class="toclevel-1"><a href="#Expressions"><span class="tocnumber">7</span> <span class="toctext">Expressions:</span></a></li>
-<li class="toclevel-1"><a href="#Operators"><span class="tocnumber">8</span> <span class="toctext">Operators:</span></a></li>
-<li class="toclevel-1"><a href="#Functions"><span class="tocnumber">9</span> <span class="toctext">Functions:</span></a></li>
-<li class="toclevel-1"><a href="#Fields"><span class="tocnumber">10</span> <span class="toctext">Fields</span></a></li>
-<li class="toclevel-1"><a href="#Built-In-Functions"><span class="tocnumber">11</span> <span class="toctext">Built-In Functions:</span></a></li>
-<li class="toclevel-1"><a href="#Built-In-Procedures"><span class="tocnumber">12</span> <span class="toctext">Built-In Procedures:</span></a></li>
-<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">13</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#unitptr"><span class="tocnumber">3</span> <span class="toctext">unitptr</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Char"><span class="tocnumber">3.1</span> <span class="toctext">Char</span></a>
+<ul>
+<li class="toclevel-3"><a href="#Messages"><span class="tocnumber">3.1.1</span> <span class="toctext">Messages:</span></a></li>
+<li class="toclevel-3"><a href="#Built-in-Variables"><span class="tocnumber">3.1.2</span> <span class="toctext">Built-in Variables:</span></a></li>
+<li class="toclevel-3"><a href="#DIL-constructs"><span class="tocnumber">3.1.3</span> <span class="toctext">DIL constructs:</span></a></li>
+<li class="toclevel-3"><a href="#Assignment"><span class="tocnumber">3.1.4</span> <span class="toctext">Assignment:</span></a></li>
+<li class="toclevel-3"><a href="#Expressions"><span class="tocnumber">3.1.5</span> <span class="toctext">Expressions:</span></a></li>
+<li class="toclevel-3"><a href="#Operators"><span class="tocnumber">3.1.6</span> <span class="toctext">Operators:</span></a></li>
+<li class="toclevel-3"><a href="#Functions"><span class="tocnumber">3.1.7</span> <span class="toctext">Functions:</span></a></li>
+<li class="toclevel-3"><a href="#Fields"><span class="tocnumber">3.1.8</span> <span class="toctext">Fields</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#unitptr-2"><span class="tocnumber">4</span> <span class="toctext">unitptr</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Char-2"><span class="tocnumber">4.1</span> <span class="toctext">Char</span></a>
+<ul>
+<li class="toclevel-3"><a href="#Built-In-Functions"><span class="tocnumber">4.1.1</span> <span class="toctext">Built-In Functions:</span></a></li>
+<li class="toclevel-3"><a href="#Built-In-Procedures"><span class="tocnumber">4.1.2</span> <span class="toctext">Built-In Procedures:</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">5</span> <span class="toctext">follow()</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">6</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -430,7 +447,9 @@ dilend
 <p><br />
 </p>
 <pre>---~---~---~---~---~---~---~---~---
-<b>The unitptr has the following fields:</b>
+</pre>
+<h1><span class="mw-headline" id="unitptr">unitptr</span></h1>
+<pre><b>The unitptr has the following fields:</b>
 </pre>
 <pre>   unitptr:
       'names'        :stringlist (RW)
@@ -535,6 +554,14 @@ dilend
       'loadcount'    :integer (RO)
          Returns the number of units loaded in the game
          of this definition (zoneidx,nameidx / idx)
+</pre>
+<h2><span class="mw-headline" id="Char">Char</span></h2>
+<p>If the unitptr.type == UNIT_ST_PC or UNIT_ST_NPC then you can use these flags:
+</p>
+<pre>      'master'         :unitptr (RW)
+         The unitptr to the master that this CHAR is following. See also <a href="./Manual:DIL-Manual-follow()" title="Manual:DIL Manual/follow()">follow()</a>
+</pre>
+<pre>      ... And a whole slew of other fields.
 </pre>
 <p><br />
 <span id="zptr"></span>
@@ -1738,6 +1765,7 @@ cleared whenever there is a possibility that they are rendered unusable.
 <td><a href="./Manual:DIL-Manual-string" title="Manual:DIL Manual/string">string</a></td>
 <td>string of text
 </td></tr></tbody></table>
+<h1><span class="mw-headline" id="unitptr_2">unitptr</span></h1>
 <pre><b>The unitptr has the following fields:</b>
 </pre>
 <pre>   unitptr:
@@ -1843,6 +1871,14 @@ cleared whenever there is a possibility that they are rendered unusable.
       'loadcount'    :integer (RO)
          Returns the number of units loaded in the game
          of this definition (zoneidx,nameidx / idx)
+</pre>
+<h2><span class="mw-headline" id="Char_2">Char</span></h2>
+<p>If the unitptr.type == UNIT_ST_PC or UNIT_ST_NPC then you can use these flags:
+</p>
+<pre>      'master'         :unitptr (RW)
+         The unitptr to the master that this CHAR is following. See also <a href="./Manual:DIL-Manual-follow()" title="Manual:DIL Manual/follow()">follow()</a>
+</pre>
+<pre>      ... And a whole slew of other fields.
 </pre>
 <p><br />
 <span id="uobj"></span>
@@ -3498,17 +3534,13 @@ from the right defined in its second argument.
 </p>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bpfol"></span>
-</p>
+<h1><span id="follow()"></span><span class="mw-headline" id="follow.28.29">follow()</span></h1>
 <pre>follow( f&#160;: unitptr, m&#160;: unitptr )
    f&#160;: The character to follow
-   m&#160;: The character to be followed
+   m&#160;: The character to be 
 </pre>
-<pre>   Unconditionally makes 'f' follow 'm', even if 'f' is mortally
-   wounded, sleeping, fighting or whatever.
-</pre>
-<p><br />
+<p>Unconditionally makes 'f' follow 'm', even if 'f' is mortally wounded, sleeping, fighting or whatever. See also the unitptr field <a href="./Manual:DIL-Manual-unitptr#Char" title="Manual:DIL Manual/unitptr">master</a> for CHARs.
+</p><p><br />
 <span id="bpflog"></span>
 </p>
 <pre><b>Function:</b>  <i>flog (filename&#160;: string,  s&#160;: string, wa&#160;: string );</i>
