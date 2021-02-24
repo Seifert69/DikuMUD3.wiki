@@ -11,28 +11,33 @@
 <ul>
 <li class="toclevel-3"><a href="#Messages"><span class="tocnumber">3.1.1</span> <span class="toctext">Messages:</span></a></li>
 <li class="toclevel-3"><a href="#Built-in-Variables"><span class="tocnumber">3.1.2</span> <span class="toctext">Built-in Variables:</span></a></li>
-<li class="toclevel-3"><a href="#DIL-constructs"><span class="tocnumber">3.1.3</span> <span class="toctext">DIL constructs:</span></a></li>
-<li class="toclevel-3"><a href="#Assignment"><span class="tocnumber">3.1.4</span> <span class="toctext">Assignment:</span></a></li>
-<li class="toclevel-3"><a href="#Expressions"><span class="tocnumber">3.1.5</span> <span class="toctext">Expressions:</span></a></li>
-<li class="toclevel-3"><a href="#Operators"><span class="tocnumber">3.1.6</span> <span class="toctext">Operators:</span></a></li>
-<li class="toclevel-3"><a href="#Functions"><span class="tocnumber">3.1.7</span> <span class="toctext">Functions:</span></a></li>
-<li class="toclevel-3"><a href="#Fields"><span class="tocnumber">3.1.8</span> <span class="toctext">Fields</span></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#unitptr-2"><span class="tocnumber">4</span> <span class="toctext">unitptr</span></a>
+<li class="toclevel-1"><a href="#medium"><span class="tocnumber">4</span> <span class="toctext">medium</span></a>
 <ul>
-<li class="toclevel-2"><a href="#Char-2"><span class="tocnumber">4.1</span> <span class="toctext">Char</span></a>
+<li class="toclevel-2"><a href="#DIL-constructs"><span class="tocnumber">4.1</span> <span class="toctext">DIL constructs:</span></a></li>
+<li class="toclevel-2"><a href="#Assignment"><span class="tocnumber">4.2</span> <span class="toctext">Assignment:</span></a></li>
+<li class="toclevel-2"><a href="#Expressions"><span class="tocnumber">4.3</span> <span class="toctext">Expressions:</span></a></li>
+<li class="toclevel-2"><a href="#Operators"><span class="tocnumber">4.4</span> <span class="toctext">Operators:</span></a></li>
+<li class="toclevel-2"><a href="#Functions"><span class="tocnumber">4.5</span> <span class="toctext">Functions:</span></a></li>
+<li class="toclevel-2"><a href="#Fields"><span class="tocnumber">4.6</span> <span class="toctext">Fields</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#unitptr-2"><span class="tocnumber">5</span> <span class="toctext">unitptr</span></a>
 <ul>
-<li class="toclevel-3"><a href="#Built-In-Functions"><span class="tocnumber">4.1.1</span> <span class="toctext">Built-In Functions:</span></a></li>
-<li class="toclevel-3"><a href="#Built-In-Procedures"><span class="tocnumber">4.1.2</span> <span class="toctext">Built-In Procedures:</span></a></li>
+<li class="toclevel-2"><a href="#Char-2"><span class="tocnumber">5.1</span> <span class="toctext">Char</span></a>
+<ul>
+<li class="toclevel-3"><a href="#Built-In-Functions"><span class="tocnumber">5.1.1</span> <span class="toctext">Built-In Functions:</span></a></li>
+<li class="toclevel-3"><a href="#Built-In-Procedures"><span class="tocnumber">5.1.2</span> <span class="toctext">Built-In Procedures:</span></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">5</span> <span class="toctext">follow()</span></a></li>
-<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">6</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">6</span> <span class="toctext">follow()</span></a></li>
+<li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">7</span> <span class="toctext">senddone()</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">8</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -1083,18 +1088,9 @@ reasonable minimum, and you should NEVER use the time-consuming findxxx-function
 </pre>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="medium"></span>
-</p>
-<pre>'medium'
-   This variable is a unit pointer to the unit which was used during an
-   operation. For 'done' messages this could for example be a bag which
-   was the medium in a get operation.
-   See description of messages for more information.
-</pre>
-<pre>---~---~---~---~---~---~---~---~---
-</pre>
-<p><br />
+<h1><span class="mw-headline" id="medium">medium</span></h1>
+<p>This built-in variable is a unit pointer to the unit which was used during an operation. For 'done' messages this could for example be a bag which  the medium in a get operation. See description of messages for more information.
+</p><p><br />
 <span id="power"></span>
 </p>
 <pre>'power'
@@ -3819,11 +3815,10 @@ dilend
 <pre>       pc.hp&#160;:= pc.hp - 100;
        position_update(pc);
 </pre>
-<p><br />
-<span id="bpsend_done"></span>
+<h1><span id="senddone()"></span><span class="mw-headline" id="senddone.28.29">senddone()</span></h1>
+<p><b>Function:</b>
 </p>
-<pre><b>Function:</b>
-send_done( c&#160;: string, a :unitptr, m&#160;: unitptr, t :unitptr, p&#160;: integer, arg&#160;: string, o&#160;: unitptr);
+<pre>send_done( c&#160;: string, a :unitptr, m&#160;: unitptr, t :unitptr, p&#160;: integer, arg&#160;: string, o&#160;: unitptr);
 </pre>
 <pre>  <b>c</b>
          the command string that is sending the message
@@ -3841,15 +3836,20 @@ send_done( c&#160;: string, a :unitptr, m&#160;: unitptr, t :unitptr, p&#160;: i
          the unitptr (other) you also want the message to go to
 </pre>
 <p><br />
+This sends the 'SFB_DONE' message to any dils that are waiting for it in the
+surrounding area and to the other pointer if not null.  The following is just
+one example you can find many more in <b>commands.zon</b>
+</p><p><b>Built-in variables</b>:
 </p>
-<pre>  This sends the 'SFB_DONE' message to any dils that are waiting for it in the
-  surrounding area and to the other pointer if not null.  The following is just
-  one example you can find many more in <b>commands.zon</b>
+<pre> activator&#160;: unitptr
+ medium    : unitptr
+ target    : unitptr
+ argument  : string
+ power     : integer
 </pre>
 <pre><b>Example:</b>
-<i>
----~---~---~---~---~---~---~---~---
-</i></pre><i><pre>dilbegin do_read (arg:string);
+</pre>
+<pre>dilbegin do_read (arg:string);
 var
 brdname:string;
         i:integer;
@@ -3863,30 +3863,34 @@ brdname:string;
         act_str:string;
 code
 {
-i:=atoi (arg);
-if (i&lt;0)
+  i:=atoi (arg);
+ if (i&lt;0)
         {
         exec ("look "+arg,self);
         goto read_quit;
         }
-</pre></i><i><pre>if (itoa (i)!=arg)
+
+if (itoa (i)!=arg)
         {
         exec ("look "+arg,self);
         goto read_quit;
         }
-</pre></i><i><pre>u:=self.outside.inside;
+
+u:=self.outside.inside;
 while (u!=null)
         {
         if ((u.type==UNIT_ST_OBJ) and (u.objecttype==ITEM_BOARD))
                 break;
         u:=u.next;
         }
-</pre></i><i><pre>if (u==null)
+
+if (u==null)
         {
         act ("You do not see that here.",A_ALWAYS,self,null,null,TO_CHAR);
         quit;
         }
-</pre></i><i><pre>                if (u.extra.["$BOARD_L_RES"].descr!="")
+
+                if (u.extra.["$BOARD_L_RES"].descr!="")
                 {
                 act_str:=u.extra.["$BOARD_L_RES"].descr(self,u);
                 if (act_str!="")
@@ -3896,7 +3900,8 @@ while (u!=null)
                 quit;
                 }
                 }
-</pre></i><i><pre>brdname:=u.names.[length (u.names)-1];
+</pre>
+<pre>brdname:=u.names.[length (u.names)-1];
 i:=loadstr (brdname+".idx",temp);
 if (i&lt;=0)
         {
@@ -3904,7 +3909,8 @@ if (i&lt;=0)
                 A_ALWAYS,self,null,null,TO_CHAR);
         goto read_quit;
         }
-</pre></i><i><pre>templist:=split(temp,"&amp;x");
+</pre>
+<pre>templist:=split(temp,"&amp;x");
 ln:=length (templist);
 x:="$BOARD_MAX" in self.extra;
 if ((atoi(arg)&gt;atoi(x.descr)) or
@@ -3914,7 +3920,8 @@ if ((atoi(arg)&gt;atoi(x.descr)) or
                 A_ALWAYS,self,null,null,TO_CHAR);
         goto read_quit;
         }
-</pre></i><i><pre>i:=atoi(arg);
+</pre>
+<pre>i:=atoi(arg);
 temp:=templist.[i-1];
 f_name:=getword(temp);
 i:=loadstr (brdname+"."+f_name,buff);
@@ -3930,21 +3937,22 @@ if (i&lt;1)
                 A_ALWAYS,self,null,null,TO_CHAR);
                 quit;
                 }
-</pre></i><i><pre>templist:=split(f_name,".");
+</pre>
+<pre>templist:=split(f_name,".");
 if (length(templist)&lt;2)
         act ("Message "+arg+":  "+temp,
                 A_ALWAYS,self,null,null,TO_CHAR);
 else
         act ("Message "+arg+":  Re:  "+temp,
                 A_ALWAYS,self,null,null,TO_CHAR);
-</pre></i><i><pre>pagestring(buff,self);
-</pre></i><i><pre>:read_quit:
+</pre>
+<pre>pagestring(buff,self);
+</pre>
+<pre>:read_quit:
  send_done("read",self,null,u,0,arg,null);
 quit;
 }
 dilend
-</pre></i><i><pre>---~---~---~---~---~---~---~---~---
-</pre></i><i></i><pre><i></i>
 </pre>
 <p><br />
 <span id="bfsend_pre"></span>

@@ -1,8 +1,7 @@
-<div class="mw-parser-output"><p><br />
-<span id="bpsend_done"></span>
+<div class="mw-parser-output"><h1><span id="senddone()"></span><span class="mw-headline" id="senddone.28.29">senddone()</span></h1>
+<p><b>Function:</b>
 </p>
-<pre><b>Function:</b>
-send_done( c&#160;: string, a :unitptr, m&#160;: unitptr, t :unitptr, p&#160;: integer, arg&#160;: string, o&#160;: unitptr);
+<pre>send_done( c&#160;: string, a :unitptr, m&#160;: unitptr, t :unitptr, p&#160;: integer, arg&#160;: string, o&#160;: unitptr);
 </pre>
 <pre>  <b>c</b>
          the command string that is sending the message
@@ -20,15 +19,20 @@ send_done( c&#160;: string, a :unitptr, m&#160;: unitptr, t :unitptr, p&#160;: i
          the unitptr (other) you also want the message to go to
 </pre>
 <p><br />
+This sends the 'SFB_DONE' message to any dils that are waiting for it in the
+surrounding area and to the other pointer if not null.  The following is just
+one example you can find many more in <b>commands.zon</b>
+</p><p><b>Built-in variables</b>:
 </p>
-<pre>  This sends the 'SFB_DONE' message to any dils that are waiting for it in the
-  surrounding area and to the other pointer if not null.  The following is just
-  one example you can find many more in <b>commands.zon</b>
+<pre> activator&#160;: unitptr
+ medium    : unitptr
+ target    : unitptr
+ argument  : string
+ power     : integer
 </pre>
 <pre><b>Example:</b>
-<i>
----~---~---~---~---~---~---~---~---
-</i></pre><i><pre>dilbegin do_read (arg:string);
+</pre>
+<pre>dilbegin do_read (arg:string);
 var
 brdname:string;
         i:integer;
@@ -42,30 +46,34 @@ brdname:string;
         act_str:string;
 code
 {
-i:=atoi (arg);
-if (i&lt;0)
+  i:=atoi (arg);
+ if (i&lt;0)
         {
         exec ("look "+arg,self);
         goto read_quit;
         }
-</pre></i><i><pre>if (itoa (i)!=arg)
+
+if (itoa (i)!=arg)
         {
         exec ("look "+arg,self);
         goto read_quit;
         }
-</pre></i><i><pre>u:=self.outside.inside;
+
+u:=self.outside.inside;
 while (u!=null)
         {
         if ((u.type==UNIT_ST_OBJ) and (u.objecttype==ITEM_BOARD))
                 break;
         u:=u.next;
         }
-</pre></i><i><pre>if (u==null)
+
+if (u==null)
         {
         act ("You do not see that here.",A_ALWAYS,self,null,null,TO_CHAR);
         quit;
         }
-</pre></i><i><pre>                if (u.extra.["$BOARD_L_RES"].descr!="")
+
+                if (u.extra.["$BOARD_L_RES"].descr!="")
                 {
                 act_str:=u.extra.["$BOARD_L_RES"].descr(self,u);
                 if (act_str!="")
@@ -75,7 +83,8 @@ while (u!=null)
                 quit;
                 }
                 }
-</pre></i><i><pre>brdname:=u.names.[length (u.names)-1];
+</pre>
+<pre>brdname:=u.names.[length (u.names)-1];
 i:=loadstr (brdname+".idx",temp);
 if (i&lt;=0)
         {
@@ -83,7 +92,8 @@ if (i&lt;=0)
                 A_ALWAYS,self,null,null,TO_CHAR);
         goto read_quit;
         }
-</pre></i><i><pre>templist:=split(temp,"&amp;x");
+</pre>
+<pre>templist:=split(temp,"&amp;x");
 ln:=length (templist);
 x:="$BOARD_MAX" in self.extra;
 if ((atoi(arg)&gt;atoi(x.descr)) or
@@ -93,7 +103,8 @@ if ((atoi(arg)&gt;atoi(x.descr)) or
                 A_ALWAYS,self,null,null,TO_CHAR);
         goto read_quit;
         }
-</pre></i><i><pre>i:=atoi(arg);
+</pre>
+<pre>i:=atoi(arg);
 temp:=templist.[i-1];
 f_name:=getword(temp);
 i:=loadstr (brdname+"."+f_name,buff);
@@ -109,19 +120,20 @@ if (i&lt;1)
                 A_ALWAYS,self,null,null,TO_CHAR);
                 quit;
                 }
-</pre></i><i><pre>templist:=split(f_name,".");
+</pre>
+<pre>templist:=split(f_name,".");
 if (length(templist)&lt;2)
         act ("Message "+arg+":  "+temp,
                 A_ALWAYS,self,null,null,TO_CHAR);
 else
         act ("Message "+arg+":  Re:  "+temp,
                 A_ALWAYS,self,null,null,TO_CHAR);
-</pre></i><i><pre>pagestring(buff,self);
-</pre></i><i><pre>:read_quit:
+</pre>
+<pre>pagestring(buff,self);
+</pre>
+<pre>:read_quit:
  send_done("read",self,null,u,0,arg,null);
 quit;
 }
 dilend
-</pre></i><i><pre>---~---~---~---~---~---~---~---~---
-</pre></i><i></i><pre><i></i>
 </pre></div>
