@@ -438,7 +438,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="./Help-Loginraces" title="Help/Loginraces">Loginraces</a></li>
 <li><a href="/index.php?title=Help/Longbow&amp;action=edit&amp;redlink=1" class="new" title="Help/Longbow (page does not exist)">Longbow</a></li>
 <li><a href="/index.php?title=Help/Longsword&amp;action=edit&amp;redlink=1" class="new" title="Help/Longsword (page does not exist)">Longsword</a></li>
-<li><a href="/index.php?title=Help/Look&amp;action=edit&amp;redlink=1" class="new" title="Help/Look (page does not exist)">Look</a></li>
+<li><a href="./Help-Look" title="Help/Look">Look</a></li>
 <li><a href="/index.php?title=Help/Lucern&amp;action=edit&amp;redlink=1" class="new" title="Help/Lucern (page does not exist)">Lucern</a></li>
 <li><a href="/index.php?title=Help/Mace&amp;action=edit&amp;redlink=1" class="new" title="Help/Mace (page does not exist)">Mace</a></li>
 <li><a href="/index.php?title=Help/Madness&amp;action=edit&amp;redlink=1" class="new" title="Help/Madness (page does not exist)">Madness</a></li>
