@@ -13,7 +13,7 @@ guidelines for creating magical items.
 </p><p>Note: In general each +5 / -5 could be said to equal AD&amp;D +1 / -1 bonuses.
 </p><p>2.1  Craftsmanship (%, Table 1)
 The  craftsmanship expresses of what material a weapon, shield  or
-armour  is made and how well it has been constructed. The material
+armor  is made and how well it has been constructed. The material
 is  calculated  by selecting appropriate material &amp;  craftsmanship
 percentages from Table 1 and Table 2 below.   The result is an overall
 craftsmanship in the range [-25% ..                              +25%].
@@ -24,19 +24,22 @@ huge penalty for being made of wood. In general there should be no
 modification  on  a  weapons  default material.  A  wooden  shield
 should not get -15% - it should just have fewer hitpoints  -  hope
 you catch the drift...
-</p><p>Materia  Qty   Weight      Costl              Mul.        Mul.
-Wood      -15%           ?     x 0.2                 (differs)
-Bone      -14%           ?     x 0.3
-Ebony     -13%           ?     x 1.7
-Gold      -11%       19.30     x 512
-Stone      -8%           ?     x 0.2
-Silver    -10%       10.50    x 64.0
-Bronze     -5%        8.50     x 0.8
-Iron        0%        7.90     x 1.0
-Steel       5%        9.00     x 200                    (rare)
-Mithril    10%        6.00    x 4096                   (rarer)
-Diamond    15%           ?   x 32768                 (extreme)
-Table 1
+</p>
+<pre>  Material  Qty   Weight         Cost              Mul.        Mul.
+  Wood      -15%           ?     x 0.2                 (differs)
+  Bone      -14%           ?     x 0.3
+  Ebony     -13%           ?     x 1.7
+  Gold      -11%       19.30     x 512
+  Stone      -8%           ?     x 0.2
+  Silver    -10%       10.50    x 64.0
+  Bronze     -5%        8.50     x 0.8
+  Iron        0%        7.90     x 1.0
+  Steel       5%        9.00     x 200                    (rare)
+  Mithril    10%        6.00    x 4096                   (rarer)
+  Diamond    15%           ?   x 32768                 (extreme)
+  Table 1
+</pre>
+<p><br />
 This table translates materials into a quality relative to iron.
 See  also  Table  2  for  craftsmanship  modifications.  The  cost
 multiplier is multiplied onto the base cost of an item  if  it  is
@@ -51,14 +54,17 @@ balance. Use Table 2 for this purpose. Of course it is  not possible
 to have a none sword of metal. NONE only applies  to weapons
 created by nature (for example a branch).  The  resulting
 craftsmanship is a percentage in the range [-15%..+15%].
-</p><p>Craftsmanshi  QTY     Cost     p                Mul.
-None          -15%       N/A
-Poor           -8%     x 0.6
-Average         0%     x 1.0
-Good            5%     x 1.5
-Exceptional    10%     x 2.5
-Divine         15%     x 4.0
-Table 2
+</p>
+<pre>  Craftsmanship  QTY     Cost                  Mul.
+  None          -15%       N/A
+  Poor           -8%     x 0.6
+  Average         0%     x 1.0
+  Good            5%     x 1.5
+  Exceptional    10%     x 2.5
+  Divine         15%     x 4.0
+  Table 2
+</pre>
+<p><br />
 This  table  shows which effect craftsmanship has  on  Weapon  and
 Armour  quality. The cost multiplier is multiplied onto  the  base
 cost of a weapon.Examples:·     A bronze helmet made by a skilled
@@ -69,16 +75,18 @@ A normal reinforced wooden shield has 0% + 0% = 0%.·
 A  diamond dagger made by a god would have no more than  25% even
 though the tables would indicate 30%.
 </p><p>2.2  Magic Bonuses
-</p><p>Magic  bonuses can also be applied to weapons, shields &amp;  armours.
+</p><p>Magic  bonuses can also be applied to weapons, shields &amp;  armors.
 It  is  in the interval -25% to 25% (0% is no magic). Remember  to
 set the UNIT_FL_MAGIC if the weapon has any magic bonuses.
-</p><p>Power of Item Bonus  Maximum in World       Rent          Cost multiplier
-Standard        +5        20-40          Approx. cost    x 1.0  Magic / 10
-Powerful       +10        10-20          Approx. cost    x 2.0  Magic / 10
-Demi-god       +15         5-10          Approx. cost    x 4.0  Magic / 10
-God-Magic      +20         2-5           Approx. cost    x 8.0        / 10
-Artifacts      +25         1-2           Approx. cost    x 16.0       / 10
-</p><p>3.   WEAPON CONSTRUCTION
+</p>
+<pre>  Power of Item Bonus  Maximum in World       Rent          Cost multiplier
+  Standard        +5        20-40          Approx. cost    x 1.0  Magic / 10
+  Powerful       +10        10-20          Approx. cost    x 2.0  Magic / 10
+  Demi-god       +15         5-10          Approx. cost    x 4.0  Magic / 10
+  God-Magic      +20         2-5           Approx. cost    x 8.0        / 10
+  Artifacts      +25         1-2           Approx. cost    x 16.0       / 10
+</pre>
+<p>3.   WEAPON CONSTRUCTION
 To  create  a  weapon  you must determine the  following  specific
 information about your particular weapon. The means by  which  you
 create  a weapon also applies to the definition of the hand  of  a
@@ -89,8 +97,8 @@ macros which is larger than (after) WPN_GROUP_MAX). For example
 WPN_DAGGER. The weapon category determines which skill is required
 for using  (and defending against) the weapon.
 </p><p>3.2  Examples
-</p><p>A   standard   macro  WEAPON_DEF(weapon_category,  craftsmanship,
-magic_bonus)  is available, and should be used for  defining  the
+</p><p>A   standard   macro  WEAPON_DEF(weapon_category,  craftsmanship,
+magic_bonus)  is available, and should be used for  defining  the
 weapons values.Note  that both craftsmanship &amp; magic bonuses are in
 the range  [-25%..+25%].
 </p><p>A  flail (two handed) of non-pure iron (-3%), a little better than
@@ -101,7 +109,7 @@ and magically enchanted might be:     flags {UNIT_FL_MAGIC}
 WEAPON_DEF(WPN_DAGGER, 0, +5)
 </p><p>An old shaky wooden stick could be:     WEAPON_DEF(WPN_CLUB, -5, 0)
 </p><p>A  wooden bastard sword would have considerable less craftsmanship
-than  listed  since wood prevents the slashing effect,  also  it
+than  listed  since wood prevents the slashing effect,  also  it
 would  be non-sense to apply better than average craftsmanship  in
 this case:     WEAPON_DEF(WPN_BROAD_SWORD, -15, 0)
 </p><p>Very  special weapons ought to exist only in limited numbers  even
