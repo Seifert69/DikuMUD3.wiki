@@ -326,7 +326,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Groups&amp;action=edit&amp;redlink=1" class="new" title="Help/Groups (page does not exist)">Groups</a></li>
 <li><a href="/index.php?title=Help/Groupteleport&amp;action=edit&amp;redlink=1" class="new" title="Help/Groupteleport (page does not exist)">Groupteleport</a></li>
 <li><a href="/index.php?title=Help/Guests&amp;action=edit&amp;redlink=1" class="new" title="Help/Guests (page does not exist)">Guests</a></li>
-<li><a href="/index.php?title=Help/Guilds&amp;action=edit&amp;redlink=1" class="new" title="Help/Guilds (page does not exist)">Guilds</a></li>
+<li><a href="./Help-Guilds" title="Help/Guilds">Guilds</a></li>
 <li><a href="/index.php?title=Help/Guisarme&amp;action=edit&amp;redlink=1" class="new" title="Help/Guisarme (page does not exist)">Guisarme</a></li>
 <li><a href="/index.php?title=Help/Halberd&amp;action=edit&amp;redlink=1" class="new" title="Help/Halberd (page does not exist)">Halberd</a></li>
 <li><a href="/index.php?title=Help/Halfelves&amp;action=edit&amp;redlink=1" class="new" title="Help/Halfelves (page does not exist)">Halfelves</a></li>
