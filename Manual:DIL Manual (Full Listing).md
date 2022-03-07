@@ -30,14 +30,21 @@
 <li class="toclevel-2"><a href="#Char-2"><span class="tocnumber">5.1</span> <span class="toctext">Char</span></a>
 <ul>
 <li class="toclevel-3"><a href="#Built-In-Functions"><span class="tocnumber">5.1.1</span> <span class="toctext">Built-In Functions:</span></a></li>
-<li class="toclevel-3"><a href="#Built-In-Procedures"><span class="tocnumber">5.1.2</span> <span class="toctext">Built-In Procedures:</span></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">6</span> <span class="toctext">follow()</span></a></li>
-<li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">7</span> <span class="toctext">senddone()</span></a></li>
-<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">8</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#integer-isaff-.28-u-:-unitptr-.2C-i--integer-.29"><span class="tocnumber">6</span> <span class="toctext">integer isaff ( u&#160;: unitptr , i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#stringlist-split-.28-var-s-:-string.2C-var-t--string.29"><span class="tocnumber">7</span> <span class="toctext">stringlist split ( var s&#160;: string, var t&#160;: string)</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Built-In-Procedures"><span class="tocnumber">7.1</span> <span class="toctext">Built-In Procedures:</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">8</span> <span class="toctext">follow()</span></a></li>
+<li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">9</span> <span class="toctext">senddone()</span></a></li>
+<li class="toclevel-1"><a href="#subaff-.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">10</span> <span class="toctext">subaff ( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#addaff.28-u-:-unitptr.2C-id-:-integer.2C-duration-:-integer.2C-beat:-integer.2C-data0-:-integer.2C-data1:-integer.2C-data2:-integer.2C-tif-first-:-integer.2C-tif-tick-:-integer.2C-tif-last-:-integer.2C-apf--integer.29"><span class="tocnumber">11</span> <span class="toctext">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">12</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -2837,13 +2844,23 @@ dilend
 </pre>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bfisaff"></span>
+<h1><span id="integer_isaff_(_u_:_unitptr_,_i_:_integer_)"></span><span class="mw-headline" id="integer_isaff_.28_u_:_unitptr_.2C_i_:_integer_.29">integer isaff ( u&#160;: unitptr , i&#160;: integer )</span></h1>
+<pre> u&#160;: A unit to be examined.
+ i&#160;: An id of an affect, see ID_* in values.h and/or vme.h
+ result: TRUE, if unit 'u' is affected by affect id 'i'
+</pre>
+<p><b>Examples:</b>
 </p>
-<pre>integer isaff ( u&#160;: unitptr , i&#160;: integer )
-   u&#160;: A unit to be examined.
-   i&#160;: An id of an affect, see ID_* in values.h and/or vme.h
-   return: TRUE, if unit 'u' is affected by affect id 'i'
+<pre> if (isaff(self, ID_BLIND_CHAR))
+   sendtext("You're blinded", self);
+</pre>
+<p>This command scans the unit 'u' for any affect matching the id 'i'
+and returns TRUE if one is found.
+</p><p>See also:
+</p>
+<pre> &gt; <a href="./Manual:DIL-Manual-subaff()" title="Manual:DIL Manual/subaff()">subaff()</a>
+ &gt; <a href="./Manual:DIL-Manual-addaff()" title="Manual:DIL Manual/addaff()">addaff()</a>
+ &gt; <a href="./Manual:DIL-Manual-getaffects()" title="Manual:DIL Manual/getaffects()">getaffects()</a>
 </pre>
 <p><br />
 <span id="bfislight"></span>
@@ -3179,17 +3196,12 @@ char to have logged on.
 </pre>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bfsplit"></span>
-</p>
-<pre>stringlist split ( var s&#160;: string, var t&#160;: string)
-       s&#160;: A string with zero or more words separated by var t.
-   return: A stringlist where each string was a word in 's'
-           separated by string 't'.
+<h1><span id="stringlist_split_(_var_s_:_string,_var_t_:_string)"></span><span class="mw-headline" id="stringlist_split_.28_var_s_:_string.2C_var_t_:_string.29">stringlist split ( var s&#160;: string, var t&#160;: string)</span></h1>
+<pre> s&#160;: A string with zero or more words separated by var t.
+ return: A stringlist where each string was a word in 's' separated by string 't'.
 </pre>
-<pre>		   You can use '&amp;x' to split a string by line.  This is very usefull when reading in files with 'loadstr'.
-</pre>
-<p><br />
+<p>You can use '&amp;x' to split a string by line.  This is very useful when reading in files with 'loadstr'.
+</p><p><br />
 <span id="bfleft"></span>
 </p>
 <pre><b>Function:</b>  <i>string left ( o&#160;: string, l&#160;: integer );</i>
@@ -4302,26 +4314,32 @@ dilend
 </p>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bpsubaff"></span>
+<h1><span id="subaff_(_u_:_unitptr,_i_:_integer_)"></span><span class="mw-headline" id="subaff_.28_u_:_unitptr.2C_i_:_integer_.29">subaff ( u&#160;: unitptr, i&#160;: integer )</span></h1>
+<pre> u&#160;: Unit remove affect from.
+ i&#160;: Affect id to remove, see ID_* in values.h and/or vme.h
+ result: Removes first affect at 'u' with matching id 'i'.
+</pre>
+<p>See also:
 </p>
-<pre>subaff ( u&#160;: unitptr, i&#160;: integer )
-   u&#160;: Unit remove affect from.
-   i&#160;: Affect id to remove, see ID_* in values.h and/or vme.h
-   result: Removes first affect at 'u' with matching id 'i'.
+<pre> &gt; <a href="./Manual:DIL-Manual-isaff()" title="Manual:DIL Manual/isaff()">isaff()</a>
+ &gt; <a href="./Manual:DIL-Manual-addaff()" title="Manual:DIL Manual/addaff()">addaff()</a>
+ &gt; <a href="./Manual:DIL-Manual-getaffects()" title="Manual:DIL Manual/getaffects()">getaffects()</a>
 </pre>
-<pre>---~---~---~---~---~---~---~---~---
+<h1><span id="addaff(_u_:_unitptr,_id_:_integer,_duration_:_integer,_beat:_integer,_data0_:_integer,_data1:_integer,_data2:_integer,_tif_first_:_integer,_tif_tick_:_integer,_tif_last_:_integer,_apf_:_integer)"></span><span class="mw-headline" id="addaff.28_u_:_unitptr.2C_id_:_integer.2C_duration_:_integer.2C_beat:_integer.2C_data0_:_integer.2C_data1:_integer.2C_data2:_integer.2C_tif_first_:_integer.2C_tif_tick_:_integer.2C_tif_last_:_integer.2C_apf_:_integer.29">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></h1>
+<pre> u  : Unit to add affect to.
+ id&#160;: Affect id to add, see ID_* in values.h and/or vme.h
+ duration&#160;: Number of triggers
+ beat&#160;: How often the pulse runs (4 = 1 second)
+ data0-2&#160;: Data values for the ID_
+ tif  : The message ID 
+ apf  : The modification function
+ result: Adds affect 'id' at 'u' with first, tick, and last TIF_XXX's, etc.
 </pre>
-<p><br />
-<span id="bpaddaff"></span>
+<p>See also:
 </p>
-<pre> addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, 
-         data0&#160;: integer, data1: integer, data2: integer,
-         tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer, )
-</pre>
-<pre>   u  : Unit to add affect to.
-   id&#160;: Affect id to add, see ID_* in values.h and/or vme.h
-   result: Adds affect 'id' at 'u' with first, tick, and last TIF_XXX's
+<pre> &gt; <a href="./Manual:DIL-Manual-subaff()" title="Manual:DIL Manual/subaff()">subaff()</a>
+ &gt; <a href="./Manual:DIL-Manual-isaff()" title="Manual:DIL Manual/isaff()">isaff()</a>
+ &gt; <a href="./Manual:DIL-Manual-getaffects()" title="Manual:DIL Manual/getaffects()">getaffects()</a>
 </pre>
 <p><br />
 <span id="bpdest"></span>

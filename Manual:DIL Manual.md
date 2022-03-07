@@ -201,6 +201,7 @@
  <a href="./Manual:DIL-Manual-clear()" title="Manual:DIL Manual/clear()">clear()</a>
  <a href="./Manual:DIL-Manual-on-activation()" title="Manual:DIL Manual/on activation()">on_activation()</a>
  <a href="./Manual:DIL-Manual-shell()" title="Manual:DIL Manual/shell()">shell()</a>
+ <a href="./Manual:DIL-Manual-getaffects()" title="Manual:DIL Manual/getaffects()">getaffects()</a>
 </pre>
 <p><a href="./Manual:DIL-Manual-Ending-Notes" title="Manual:DIL Manual/Ending Notes">Ending Notes</a>
 </p></div>
