@@ -760,7 +760,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Wanduse&amp;action=edit&amp;redlink=1" class="new" title="Help/Wanduse (page does not exist)">Wanduse</a></li>
 <li><a href="./Help-Wanted" title="Help/Wanted">Wanted</a></li>
 <li><a href="/index.php?title=Help/Waraxe&amp;action=edit&amp;redlink=1" class="new" title="Help/Waraxe (page does not exist)">Waraxe</a></li>
-<li><a href="/index.php?title=Help/Warhammer&amp;action=edit&amp;redlink=1" class="new" title="Help/Warhammer (page does not exist)">Warhammer</a></li>
+<li><a href="./Help-Warhammer" title="Help/Warhammer">Warhammer</a></li>
 <li><a href="/index.php?title=Help/Warrior&amp;action=edit&amp;redlink=1" class="new" title="Help/Warrior (page does not exist)">Warrior</a></li>
 <li><a href="/index.php?title=Help/Weap&amp;action=edit&amp;redlink=1" class="new" title="Help/Weap (page does not exist)">Weap</a></li>
 <li><a href="/index.php?title=Help/Weapons&amp;action=edit&amp;redlink=1" class="new" title="Help/Weapons (page does not exist)">Weapons</a></li>
