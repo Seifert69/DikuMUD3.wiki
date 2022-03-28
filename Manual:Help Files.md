@@ -360,7 +360,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Hits&amp;action=edit&amp;redlink=1" class="new" title="Help/Hits (page does not exist)">Hits</a></li>
 <li><a href="/index.php?title=Help/Holdanimal&amp;action=edit&amp;redlink=1" class="new" title="Help/Holdanimal (page does not exist)">Holdanimal</a></li>
 <li><a href="/index.php?title=Help/Holdflight&amp;action=edit&amp;redlink=1" class="new" title="Help/Holdflight (page does not exist)">Holdflight</a></li>
-<li><a href="/index.php?title=Help/Hold&amp;action=edit&amp;redlink=1" class="new" title="Help/Hold (page does not exist)">Hold</a></li>
+<li><a href="./Help-Hold" title="Help/Hold">Hold</a></li>
 <li><a href="/index.php?title=Help/Holdmonster&amp;action=edit&amp;redlink=1" class="new" title="Help/Holdmonster (page does not exist)">Holdmonster</a></li>
 <li><a href="/index.php?title=Help/Holdundead&amp;action=edit&amp;redlink=1" class="new" title="Help/Holdundead (page does not exist)">Holdundead</a></li>
 <li><a href="/index.php?title=Help/Holygrasp&amp;action=edit&amp;redlink=1" class="new" title="Help/Holygrasp (page does not exist)">Holygrasp</a></li>
@@ -737,6 +737,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Tsunami&amp;action=edit&amp;redlink=1" class="new" title="Help/Tsunami (page does not exist)">Tsunami</a></li>
 <li><a href="/index.php?title=Help/Tuborg&amp;action=edit&amp;redlink=1" class="new" title="Help/Tuborg (page does not exist)">Tuborg</a></li>
 <li><a href="/index.php?title=Help/Turnundead&amp;action=edit&amp;redlink=1" class="new" title="Help/Turnundead (page does not exist)">Turnundead</a></li>
+<li><a href="./Help-TwoWeaponStyle" title="Help/TwoWeaponStyle">TwoWeaponStyle</a></li>
 <li><a href="/index.php?title=Help/Typo&amp;action=edit&amp;redlink=1" class="new" title="Help/Typo (page does not exist)">Typo</a></li>
 <li><a href="/index.php?title=Help/Udgaardconjurer&amp;action=edit&amp;redlink=1" class="new" title="Help/Udgaardconjurer (page does not exist)">Udgaardconjurer</a></li>
 <li><a href="./Help-Udgaard" title="Help/Udgaard">Udgaard</a></li>
@@ -771,7 +772,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Whip&amp;action=edit&amp;redlink=1" class="new" title="Help/Whip (page does not exist)">Whip</a></li>
 <li><a href="/index.php?title=Help/Whisper&amp;action=edit&amp;redlink=1" class="new" title="Help/Whisper (page does not exist)">Whisper</a></li>
 <li><a href="/index.php?title=Help/Who&amp;action=edit&amp;redlink=1" class="new" title="Help/Who (page does not exist)">Who</a></li>
-<li><a href="/index.php?title=Help/Wield&amp;action=edit&amp;redlink=1" class="new" title="Help/Wield (page does not exist)">Wield</a></li>
+<li><a href="./Help-Wield" title="Help/Wield">Wield</a></li>
 <li><a href="./Help-Wimpy" title="Help/Wimpy">Wimpy</a></li>
 <li><a href="/index.php?title=Help/Windslash&amp;action=edit&amp;redlink=1" class="new" title="Help/Windslash (page does not exist)">Windslash</a></li>
 <li><a href="/index.php?title=Help/Withdraw&amp;action=edit&amp;redlink=1" class="new" title="Help/Withdraw (page does not exist)">Withdraw</a></li>
