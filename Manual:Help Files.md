@@ -276,7 +276,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Fauchard&amp;action=edit&amp;redlink=1" class="new" title="Help/Fauchard (page does not exist)">Fauchard</a></li>
 <li><a href="/index.php?title=Help/Fear&amp;action=edit&amp;redlink=1" class="new" title="Help/Fear (page does not exist)">Fear</a></li>
 <li><a href="/index.php?title=Help/Female&amp;action=edit&amp;redlink=1" class="new" title="Help/Female (page does not exist)">Female</a></li>
-<li><a href="/index.php?title=Help/Fighter&amp;action=edit&amp;redlink=1" class="new" title="Help/Fighter (page does not exist)">Fighter</a></li>
+<li><a href="./Help-Fighter" title="Help/Fighter">Fighter</a></li>
 <li><a href="/index.php?title=Help/Fighterrp&amp;action=edit&amp;redlink=1" class="new" title="Help/Fighterrp (page does not exist)">Fighterrp</a></li>
 <li><a href="/index.php?title=Help/Fighterskills&amp;action=edit&amp;redlink=1" class="new" title="Help/Fighterskills (page does not exist)">Fighterskills</a></li>
 <li><a href="/index.php?title=Help/Fighterweapons&amp;action=edit&amp;redlink=1" class="new" title="Help/Fighterweapons (page does not exist)">Fighterweapons</a></li>
