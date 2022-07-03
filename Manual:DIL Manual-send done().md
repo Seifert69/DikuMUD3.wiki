@@ -1,7 +1,7 @@
 <div class="mw-parser-output"><h1><span id="senddone()"></span><span class="mw-headline" id="senddone.28.29">senddone()</span></h1>
 <p><b>Function:</b>
 </p>
-<pre>send_done( c&#160;: string, a :unitptr, m&#160;: unitptr, t :unitptr, p&#160;: integer, arg&#160;: string, o&#160;: unitptr);
+<pre>send_done( c&#160;: string, a :unitptr, m&#160;: unitptr, t :unitptr, p&#160;: integer, arg&#160;: string, o&#160;: unitptr, i&#160;: integer);
 </pre>
 <pre>  <b>c</b>
          the command string that is sending the message
@@ -17,6 +17,8 @@
          the argument sent with the message
   <b>o</b>
          the unitptr (other) you also want the message to go to
+  <b>i</b>
+         CMD_AUTO_XXX to send a CMD_AUTO or 0
 </pre>
 <p><br />
 This sends the 'SFB_DONE' message to any dils that are waiting for it in the
@@ -132,7 +134,7 @@ else
 <pre>pagestring(buff,self);
 </pre>
 <pre>:read_quit:
- send_done("read",self,null,u,0,arg,null);
+ send_done("read",self,null,u,0,arg,null,0);
 quit;
 }
 dilend
