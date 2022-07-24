@@ -145,7 +145,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Command&amp;action=edit&amp;redlink=1" class="new" title="Help/Command (page does not exist)">Command</a></li>
 <li><a href="/index.php?title=Help/Commands&amp;action=edit&amp;redlink=1" class="new" title="Help/Commands (page does not exist)">Commands</a></li>
 <li><a href="/index.php?title=Help/Commchannels&amp;action=edit&amp;redlink=1" class="new" title="Help/Commchannels (page does not exist)">Commchannels</a></li>
-<li><a href="/index.php?title=Help/Comm&amp;action=edit&amp;redlink=1" class="new" title="Help/Comm (page does not exist)">Comm</a></li>
+<li><a href="./Help-Comm" title="Help/Comm">Comm</a></li>
 <li><a href="/index.php?title=Help/Communicate&amp;action=edit&amp;redlink=1" class="new" title="Help/Communicate (page does not exist)">Communicate</a></li>
 <li><a href="/index.php?title=Help/Compact&amp;action=edit&amp;redlink=1" class="new" title="Help/Compact (page does not exist)">Compact</a></li>
 <li><a href="/index.php?title=Help/Condemn&amp;action=edit&amp;redlink=1" class="new" title="Help/Condemn (page does not exist)">Condemn</a></li>
@@ -426,7 +426,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Lightningsphere&amp;action=edit&amp;redlink=1" class="new" title="Help/Lightningsphere (page does not exist)">Lightningsphere</a></li>
 <li><a href="/index.php?title=Help/Lightningstorm&amp;action=edit&amp;redlink=1" class="new" title="Help/Lightningstorm (page does not exist)">Lightningstorm</a></li>
 <li><a href="/index.php?title=Help/Lightwounds&amp;action=edit&amp;redlink=1" class="new" title="Help/Lightwounds (page does not exist)">Lightwounds</a></li>
-<li><a href="/index.php?title=Help/List&amp;action=edit&amp;redlink=1" class="new" title="Help/List (page does not exist)">List</a></li>
+<li><a href="./Help-List" title="Help/List">List</a></li>
 <li><a href="/index.php?title=Help/Locateanimal&amp;action=edit&amp;redlink=1" class="new" title="Help/Locateanimal (page does not exist)">Locateanimal</a></li>
 <li><a href="/index.php?title=Help/Locate&amp;action=edit&amp;redlink=1" class="new" title="Help/Locate (page does not exist)">Locate</a></li>
 <li><a href="/index.php?title=Help/Locateobject&amp;action=edit&amp;redlink=1" class="new" title="Help/Locateobject (page does not exist)">Locateobject</a></li>
