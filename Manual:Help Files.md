@@ -541,7 +541,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Potions&amp;action=edit&amp;redlink=1" class="new" title="Help/Potions (page does not exist)">Potions</a></li>
 <li><a href="/index.php?title=Help/Pour&amp;action=edit&amp;redlink=1" class="new" title="Help/Pour (page does not exist)">Pour</a></li>
 <li><a href="/index.php?title=Help/Poweritems&amp;action=edit&amp;redlink=1" class="new" title="Help/Poweritems (page does not exist)">Poweritems</a></li>
-<li><a href="/index.php?title=Help/Practice&amp;action=edit&amp;redlink=1" class="new" title="Help/Practice (page does not exist)">Practice</a></li>
+<li><a href="./Help-Practice" title="Help/Practice">Practice</a></li>
 <li><a href="/index.php?title=Help/Pray&amp;action=edit&amp;redlink=1" class="new" title="Help/Pray (page does not exist)">Pray</a></li>
 <li><a href="/index.php?title=Help/Priests&amp;action=edit&amp;redlink=1" class="new" title="Help/Priests (page does not exist)">Priests</a></li>
 <li><a href="./Help-Professions" title="Help/Professions">Professions</a></li>

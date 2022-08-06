@@ -41,7 +41,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Wizhelp/Restore&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Restore (page does not exist)">Restore</a></li>
 <li><a href="/index.php?title=Wizhelp/Rock&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Rock (page does not exist)">Rock</a></li>
 <li><a href="/index.php?title=Wizhelp/Seize&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Seize (page does not exist)">Seize</a></li>
-<li><a href="/index.php?title=Wizhelp/Set&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Set (page does not exist)">Set</a></li>
+<li><a href="./Wizhelp-Set" title="Wizhelp/Set">Set</a></li>
 <li><a href="/index.php?title=Wizhelp/Setskill&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Setskill (page does not exist)">Setskill</a></li>
 <li><a href="/index.php?title=Wizhelp/Shutdown&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Shutdown (page does not exist)">Shutdown</a></li>
 <li><a href="/index.php?title=Wizhelp/Slime&amp;action=edit&amp;redlink=1" class="new" title="Wizhelp/Slime (page does not exist)">Slime</a></li>
