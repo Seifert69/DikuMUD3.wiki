@@ -44,7 +44,9 @@
 <li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">9</span> <span class="toctext">senddone()</span></a></li>
 <li class="toclevel-1"><a href="#subaff-.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">10</span> <span class="toctext">subaff ( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 <li class="toclevel-1"><a href="#addaff.28-u-:-unitptr.2C-id-:-integer.2C-duration-:-integer.2C-beat:-integer.2C-data0-:-integer.2C-data1:-integer.2C-data2:-integer.2C-tif-first-:-integer.2C-tif-tick-:-integer.2C-tif-last-:-integer.2C-apf--integer.29"><span class="tocnumber">11</span> <span class="toctext">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></a></li>
-<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">12</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#secure-.28-u--unitptr-.2C-label.29"><span class="tocnumber">12</span> <span class="toctext">secure ( u&#160;: unitptr , label)</span></a></li>
+<li class="toclevel-1"><a href="#unsecure-.28u--unitptr.29"><span class="tocnumber">13</span> <span class="toctext">unsecure (u&#160;: unitptr)</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">14</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -4827,22 +4829,34 @@ As if you first log on the character.  Great for reroll along with 'reset_level'
 </p>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bpsec"></span>
+<h1><span id="secure_(_u_:_unitptr_,_label)"></span><span class="mw-headline" id="secure_.28_u_:_unitptr_.2C_label.29">secure ( u&#160;: unitptr , label)</span></h1>
+<p>Secures the unitptr 'u' and jumps to 'label' when the secure is broken.
 </p>
-<pre>secure ( u&#160;: unitptr , label )
-   u&#160;: Unit to secure.
-   label&#160;: Label to jump to, on removal.
-   result: Secures a unitptr, so that the program will go to 'label'
-           if unit leaves local environment. If this happens, during
-           a call to another function/procedure, it will continue
-           at that label when the function/procedure returns.
-           If you perform some kind of call to a template, the removing
-           of a unit from the local environment will not have affect.
-           until the return from that function, as the program execution
-           will continue at the designated label after a call. Should
-           several secured units leave local environment, the last such
-           event will determine the point of execution upon return.
+<pre> u&#160;: Unit to secure.
+ label&#160;: Label to jump to, on removal.
+</pre>
+<p>Secures a unitptr, so that the program will go to 'label' if unit leaves local environment.
+The unit leaves the local environment when it is destroyed or e.g. moved to a different location
+such as an adjacent room. A transparent room in a room would not count as leaving the local environment.
+</p><p>A DIL program is tested for secures in the follow circumstances:
+</p>
+<ul><li>When the DIL program is activated (e.g. after a pause / wait())</li>
+<li>When the DIL program has performed a send(), sendto(), sendtoall(), sendtoalldil().</li>
+<li>When the DIL program calls updateposition() (because it might kill the unit)</li>
+<li>When the DIL program calls cast(), cast2() or attackspell(), meleeattack(), meleedamage().</li>
+<li>Returning from a DIL sub-function that has triggered a secure() scan.</li>
+<li>In every foreach-next step</li></ul>
+<p>A DIL program will test a specific unit for secure in the follow circumstances:
+</p>
+<ul><li>DIL destroy(u) will test if 'u' was a secured() variable and if so will trigger it if destroyed.</li>
+<li>DIL exec(str, u) will test if 'u' was a secured() variable and if so will trigger it if destroyed.</li></ul>
+<p>A specific test will also cascade down through frames.
+</p><p>If a secure() is triggered during execution in a sub-function/procedure, then once execution returns to
+the parent frame, then the parent frame will test for secure() violations before continuing execution. 
+</p><p>Should several secured units leave local environment, the last such event will determine the point of execution upon return.
+</p><p>See also:
+</p>
+<pre> &gt; unsecure
 </pre>
 <p><br />
 <span id="bfunitdir"></span>
@@ -4914,14 +4928,16 @@ directory.
 </p>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bpunsec"></span>
+<h1><span id="unsecure_(u_:_unitptr)"></span><span class="mw-headline" id="unsecure_.28u_:_unitptr.29">unsecure (u&#160;: unitptr)</span></h1>
+<p>A unit 'u' that has been secured in a DIL program can have the secure removed
+by calling unsecure on the unit'u'
 </p>
-<pre>unsecure ( u&#160;: unitptr )
-   u&#160;: Secured unit.
-   result: Drop secure on a given unit.
+<pre> u&#160;: Secured unit.
+ result: Drop secure on a given unit.
 </pre>
-<pre>---~---~---~---~---~---~---~---~---
+<p>See also:
+</p>
+<pre> &gt; secure
 </pre>
 <p><br />
 <span id="bpblock"></span>
