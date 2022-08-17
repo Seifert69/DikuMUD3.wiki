@@ -1,15 +1,33 @@
-<div class="mw-parser-output"><p><br />
-<span id="sfbcom"></span>
+<div class="mw-parser-output"><h1><span class="mw-headline" id="SFB_COM">SFB_COM</span></h1>
+<p>SFB_COM is a combat message that is sent during combat.
+</p><p>When this flag is used in a wait() statement, it will trigger on combat messages.
+The unit containing the DIL program needs not be involved in the combat itself,
+it will react to any combat in it's local environment. The combat message is sent
+just prior to the hit.
+</p><p>Only the following global value is set in a SFB_COM combat message:
 </p>
-<pre>SFB_COM            Combat message
+<pre> 'activator'&#160;: is a unitptr to the PC/NPC about to hit someone else.
 </pre>
-<pre>  When this flag is set, the routine gets activated whenever a combat is in
-  progress. The unit containing the DIL program needs not be involved in the
-  combat itself:
+<p>Note that:
+</p>
+<pre> command(CMD_AUTO_COMBAT) 
 </pre>
-<pre>     'activator'... is a unitptr to the PC/NPC about to hit someone else.
-     'argument'.... is empty.
+<p>will evaluate to TRUE.
+</p><p>Example:
+</p>
+<pre> wait(SFB_COM, activator == self);
 </pre>
-<pre>      command(CMD_AUTO_COMBAT) will evaluate to TRUE.
----~---~---~---~---~---~---~---~---
+<p>Example:
+</p>
+<pre> wait(SFB_COM, activator == self.fighting);
+</pre>
+<p>Example:
+</p>
+<pre> wait(SFB_ALL, TRUE);
+ if (command(CMD_AUTO_COMBAT))
+   exec("flee", self);
+</pre>
+<p>See also:
+</p>
+<pre> &gt; wait
 </pre></div>

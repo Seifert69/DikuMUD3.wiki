@@ -10,43 +10,47 @@
 <li class="toclevel-2"><a href="#Char"><span class="tocnumber">3.1</span> <span class="toctext">Char</span></a>
 <ul>
 <li class="toclevel-3"><a href="#Messages"><span class="tocnumber">3.1.1</span> <span class="toctext">Messages:</span></a></li>
-<li class="toclevel-3"><a href="#Built-in-Variables"><span class="tocnumber">3.1.2</span> <span class="toctext">Built-in Variables:</span></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#medium"><span class="tocnumber">4</span> <span class="toctext">medium</span></a>
+<li class="toclevel-1"><a href="#SFB-COM"><span class="tocnumber">4</span> <span class="toctext">SFB_COM</span></a>
 <ul>
-<li class="toclevel-2"><a href="#DIL-constructs"><span class="tocnumber">4.1</span> <span class="toctext">DIL constructs:</span></a></li>
-<li class="toclevel-2"><a href="#Assignment"><span class="tocnumber">4.2</span> <span class="toctext">Assignment:</span></a></li>
-<li class="toclevel-2"><a href="#Expressions"><span class="tocnumber">4.3</span> <span class="toctext">Expressions:</span></a></li>
-<li class="toclevel-2"><a href="#Operators"><span class="tocnumber">4.4</span> <span class="toctext">Operators:</span></a></li>
-<li class="toclevel-2"><a href="#Functions"><span class="tocnumber">4.5</span> <span class="toctext">Functions:</span></a></li>
-<li class="toclevel-2"><a href="#Fields"><span class="tocnumber">4.6</span> <span class="toctext">Fields</span></a></li>
+<li class="toclevel-2"><a href="#Built-in-Variables"><span class="tocnumber">4.1</span> <span class="toctext">Built-in Variables:</span></a></li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#unitptr-2"><span class="tocnumber">5</span> <span class="toctext">unitptr</span></a>
+<li class="toclevel-1"><a href="#medium"><span class="tocnumber">5</span> <span class="toctext">medium</span></a>
 <ul>
-<li class="toclevel-2"><a href="#Char-2"><span class="tocnumber">5.1</span> <span class="toctext">Char</span></a>
+<li class="toclevel-2"><a href="#DIL-constructs"><span class="tocnumber">5.1</span> <span class="toctext">DIL constructs:</span></a></li>
+<li class="toclevel-2"><a href="#Assignment"><span class="tocnumber">5.2</span> <span class="toctext">Assignment:</span></a></li>
+<li class="toclevel-2"><a href="#Expressions"><span class="tocnumber">5.3</span> <span class="toctext">Expressions:</span></a></li>
+<li class="toclevel-2"><a href="#Operators"><span class="tocnumber">5.4</span> <span class="toctext">Operators:</span></a></li>
+<li class="toclevel-2"><a href="#Functions"><span class="tocnumber">5.5</span> <span class="toctext">Functions:</span></a></li>
+<li class="toclevel-2"><a href="#Fields"><span class="tocnumber">5.6</span> <span class="toctext">Fields</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#unitptr-2"><span class="tocnumber">6</span> <span class="toctext">unitptr</span></a>
 <ul>
-<li class="toclevel-3"><a href="#Built-In-Functions"><span class="tocnumber">5.1.1</span> <span class="toctext">Built-In Functions:</span></a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li class="toclevel-1"><a href="#integer-isaff-.28-u-:-unitptr-.2C-i--integer-.29"><span class="tocnumber">6</span> <span class="toctext">integer isaff ( u&#160;: unitptr , i&#160;: integer )</span></a></li>
-<li class="toclevel-1"><a href="#stringlist-split-.28-var-s-:-string.2C-var-t--string.29"><span class="tocnumber">7</span> <span class="toctext">stringlist split ( var s&#160;: string, var t&#160;: string)</span></a>
+<li class="toclevel-2"><a href="#Char-2"><span class="tocnumber">6.1</span> <span class="toctext">Char</span></a>
 <ul>
-<li class="toclevel-2"><a href="#Built-In-Procedures"><span class="tocnumber">7.1</span> <span class="toctext">Built-In Procedures:</span></a></li>
+<li class="toclevel-3"><a href="#Built-In-Functions"><span class="tocnumber">6.1.1</span> <span class="toctext">Built-In Functions:</span></a></li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">8</span> <span class="toctext">follow()</span></a></li>
-<li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">9</span> <span class="toctext">senddone()</span></a></li>
-<li class="toclevel-1"><a href="#subaff-.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">10</span> <span class="toctext">subaff ( u&#160;: unitptr, i&#160;: integer )</span></a></li>
-<li class="toclevel-1"><a href="#addaff.28-u-:-unitptr.2C-id-:-integer.2C-duration-:-integer.2C-beat:-integer.2C-data0-:-integer.2C-data1:-integer.2C-data2:-integer.2C-tif-first-:-integer.2C-tif-tick-:-integer.2C-tif-last-:-integer.2C-apf--integer.29"><span class="tocnumber">11</span> <span class="toctext">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></a></li>
-<li class="toclevel-1"><a href="#secure-.28-u--unitptr-.2C-label.29"><span class="tocnumber">12</span> <span class="toctext">secure ( u&#160;: unitptr , label)</span></a></li>
-<li class="toclevel-1"><a href="#unsecure-.28u--unitptr.29"><span class="tocnumber">13</span> <span class="toctext">unsecure (u&#160;: unitptr)</span></a></li>
-<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">14</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#integer-isaff-.28-u-:-unitptr-.2C-i--integer-.29"><span class="tocnumber">7</span> <span class="toctext">integer isaff ( u&#160;: unitptr , i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#stringlist-split-.28-var-s-:-string.2C-var-t--string.29"><span class="tocnumber">8</span> <span class="toctext">stringlist split ( var s&#160;: string, var t&#160;: string)</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Built-In-Procedures"><span class="tocnumber">8.1</span> <span class="toctext">Built-In Procedures:</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">9</span> <span class="toctext">follow()</span></a></li>
+<li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">10</span> <span class="toctext">senddone()</span></a></li>
+<li class="toclevel-1"><a href="#subaff-.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">11</span> <span class="toctext">subaff ( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#addaff.28-u-:-unitptr.2C-id-:-integer.2C-duration-:-integer.2C-beat:-integer.2C-data0-:-integer.2C-data1:-integer.2C-data2:-integer.2C-tif-first-:-integer.2C-tif-tick-:-integer.2C-tif-last-:-integer.2C-apf--integer.29"><span class="tocnumber">12</span> <span class="toctext">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></a></li>
+<li class="toclevel-1"><a href="#secure-.28-u--unitptr-.2C-label.29"><span class="tocnumber">13</span> <span class="toctext">secure ( u&#160;: unitptr , label)</span></a></li>
+<li class="toclevel-1"><a href="#unsecure-.28u--unitptr.29"><span class="tocnumber">14</span> <span class="toctext">unsecure (u&#160;: unitptr)</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">15</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -774,20 +778,38 @@ reasonable minimum, and you should NEVER use the time-consuming findxxx-function
 <pre>      command(CMD_AUTO_TICK) will evaluate to TRUE.
 ---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="sfbcom"></span>
+<h1><span class="mw-headline" id="SFB_COM">SFB_COM</span></h1>
+<p>SFB_COM is a combat message that is sent during combat.
+</p><p>When this flag is used in a wait() statement, it will trigger on combat messages.
+The unit containing the DIL program needs not be involved in the combat itself,
+it will react to any combat in it's local environment. The combat message is sent
+just prior to the hit.
+</p><p>Only the following global value is set in a SFB_COM combat message:
 </p>
-<pre>SFB_COM            Combat message
+<pre> 'activator'&#160;: is a unitptr to the PC/NPC about to hit someone else.
 </pre>
-<pre>  When this flag is set, the routine gets activated whenever a combat is in
-  progress. The unit containing the DIL program needs not be involved in the
-  combat itself:
+<p>Note that:
+</p>
+<pre> command(CMD_AUTO_COMBAT) 
 </pre>
-<pre>     'activator'... is a unitptr to the PC/NPC about to hit someone else.
-     'argument'.... is empty.
+<p>will evaluate to TRUE.
+</p><p>Example:
+</p>
+<pre> wait(SFB_COM, activator == self);
 </pre>
-<pre>      command(CMD_AUTO_COMBAT) will evaluate to TRUE.
----~---~---~---~---~---~---~---~---
+<p>Example:
+</p>
+<pre> wait(SFB_COM, activator == self.fighting);
+</pre>
+<p>Example:
+</p>
+<pre> wait(SFB_ALL, TRUE);
+ if (command(CMD_AUTO_COMBAT))
+   exec("flee", self);
+</pre>
+<p>See also:
+</p>
+<pre> &gt; wait
 </pre>
 <p><br />
 <span id="sfbdead"></span>
