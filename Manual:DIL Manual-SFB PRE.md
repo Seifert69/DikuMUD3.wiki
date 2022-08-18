@@ -1,22 +1,21 @@
-<div class="mw-parser-output"><p><br />
-<span id="sfbpre"></span>
+<div class="mw-parser-output"><h1><span class="mw-headline" id="SFB_PRE">SFB_PRE</span></h1>
+<p>Command preprocessing
+</p><p>When this flag is set, the program is activated by a few special events
+which can then be blocked or changed. Currently, this event is triggered
+just prior to a spell being cast, and just prior to any sort of damage
+being given to a target.
+</p><p>Examples:
 </p>
-<pre>SFB_PRE            Command preprocessing
+<pre>  wait(SFB_PRE, command(CMD_AUTO_DAMAGE));
+  wait(SFB_PRE, command("cast"));
 </pre>
-<pre>  When this flag is set, the program is activated by a few special events
-  which can then be blocked or changed. Currently, this event is triggered
-  just prior to a spell being cast, and just prior to any sort of damage
-  being given to a target.
-</pre>
-<pre>  PRE "command(CMD_CAST)"
-</pre>
-<pre>  Assume a a spell is cast from player A on player B with a scroll C.
-</pre>
+<p>Assume a a spell is cast from player A on player B with a scroll C.
+</p>
 <pre>     'activator'... is a unitptr to A.
      'medium'   ... is a unitptr to C.
      'target'   ... is a unitptr to B.
 </pre>
-<pre>     command(CMD_CAST) will evaluate to TRUE.
+<pre>     command("cast") will evaluate to TRUE.
 </pre>
 <pre>     'argument'.... will contain a number followed by any
                     argument to the spell itself. You should
@@ -27,7 +26,7 @@
                     to -1.
 </pre>
 <pre>Example:
-   wait(SFB_PRE, command(CMD_CAST));
+   wait(SFB_PRE, command("cast"));
 </pre>
 <pre>   s&#160;:= getword(argument);
    splno&#160;:= atoi(s);
@@ -38,7 +37,7 @@
 </pre>
 <p><br />
 </p>
-<pre>  PRE "command(CMD_AUTO_DAMAGE)"
+<pre>  SFB_PRE "command(CMD_AUTO_DAMAGE)"
 </pre>
 <pre>  Assume that damage is given from player A to player B with a sword C.
 </pre>

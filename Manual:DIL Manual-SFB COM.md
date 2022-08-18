@@ -27,7 +27,10 @@ just prior to the hit.
  if (command(CMD_AUTO_COMBAT))
    exec("flee", self);
 </pre>
-<p>See also:
+<p>You may want to take a look at the DIL vorpalweapon() in one of the distribution zones.
+</p><p>See also:
 </p>
 <pre> &gt; wait
+ &gt; SFB_PRE
+ &gt; CMD_AUTO_DAMAGE
 </pre></div>

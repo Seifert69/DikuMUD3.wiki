@@ -14,43 +14,44 @@
 </li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#SFB-COM"><span class="tocnumber">4</span> <span class="toctext">SFB_COM</span></a>
+<li class="toclevel-1"><a href="#SFB-COM"><span class="tocnumber">4</span> <span class="toctext">SFB_COM</span></a></li>
+<li class="toclevel-1"><a href="#SFB-PRE"><span class="tocnumber">5</span> <span class="toctext">SFB_PRE</span></a>
 <ul>
-<li class="toclevel-2"><a href="#Built-in-Variables"><span class="tocnumber">4.1</span> <span class="toctext">Built-in Variables:</span></a></li>
+<li class="toclevel-2"><a href="#Built-in-Variables"><span class="tocnumber">5.1</span> <span class="toctext">Built-in Variables:</span></a></li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#medium"><span class="tocnumber">5</span> <span class="toctext">medium</span></a>
+<li class="toclevel-1"><a href="#medium"><span class="tocnumber">6</span> <span class="toctext">medium</span></a>
 <ul>
-<li class="toclevel-2"><a href="#DIL-constructs"><span class="tocnumber">5.1</span> <span class="toctext">DIL constructs:</span></a></li>
-<li class="toclevel-2"><a href="#Assignment"><span class="tocnumber">5.2</span> <span class="toctext">Assignment:</span></a></li>
-<li class="toclevel-2"><a href="#Expressions"><span class="tocnumber">5.3</span> <span class="toctext">Expressions:</span></a></li>
-<li class="toclevel-2"><a href="#Operators"><span class="tocnumber">5.4</span> <span class="toctext">Operators:</span></a></li>
-<li class="toclevel-2"><a href="#Functions"><span class="tocnumber">5.5</span> <span class="toctext">Functions:</span></a></li>
-<li class="toclevel-2"><a href="#Fields"><span class="tocnumber">5.6</span> <span class="toctext">Fields</span></a></li>
+<li class="toclevel-2"><a href="#DIL-constructs"><span class="tocnumber">6.1</span> <span class="toctext">DIL constructs:</span></a></li>
+<li class="toclevel-2"><a href="#Assignment"><span class="tocnumber">6.2</span> <span class="toctext">Assignment:</span></a></li>
+<li class="toclevel-2"><a href="#Expressions"><span class="tocnumber">6.3</span> <span class="toctext">Expressions:</span></a></li>
+<li class="toclevel-2"><a href="#Operators"><span class="tocnumber">6.4</span> <span class="toctext">Operators:</span></a></li>
+<li class="toclevel-2"><a href="#Functions"><span class="tocnumber">6.5</span> <span class="toctext">Functions:</span></a></li>
+<li class="toclevel-2"><a href="#Fields"><span class="tocnumber">6.6</span> <span class="toctext">Fields</span></a></li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#unitptr-2"><span class="tocnumber">6</span> <span class="toctext">unitptr</span></a>
+<li class="toclevel-1"><a href="#unitptr-2"><span class="tocnumber">7</span> <span class="toctext">unitptr</span></a>
 <ul>
-<li class="toclevel-2"><a href="#Char-2"><span class="tocnumber">6.1</span> <span class="toctext">Char</span></a>
+<li class="toclevel-2"><a href="#Char-2"><span class="tocnumber">7.1</span> <span class="toctext">Char</span></a>
 <ul>
-<li class="toclevel-3"><a href="#Built-In-Functions"><span class="tocnumber">6.1.1</span> <span class="toctext">Built-In Functions:</span></a></li>
+<li class="toclevel-3"><a href="#Built-In-Functions"><span class="tocnumber">7.1.1</span> <span class="toctext">Built-In Functions:</span></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#integer-isaff-.28-u-:-unitptr-.2C-i--integer-.29"><span class="tocnumber">7</span> <span class="toctext">integer isaff ( u&#160;: unitptr , i&#160;: integer )</span></a></li>
-<li class="toclevel-1"><a href="#stringlist-split-.28-var-s-:-string.2C-var-t--string.29"><span class="tocnumber">8</span> <span class="toctext">stringlist split ( var s&#160;: string, var t&#160;: string)</span></a>
+<li class="toclevel-1"><a href="#integer-isaff-.28-u-:-unitptr-.2C-i--integer-.29"><span class="tocnumber">8</span> <span class="toctext">integer isaff ( u&#160;: unitptr , i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#stringlist-split-.28-var-s-:-string.2C-var-t--string.29"><span class="tocnumber">9</span> <span class="toctext">stringlist split ( var s&#160;: string, var t&#160;: string)</span></a>
 <ul>
-<li class="toclevel-2"><a href="#Built-In-Procedures"><span class="tocnumber">8.1</span> <span class="toctext">Built-In Procedures:</span></a></li>
+<li class="toclevel-2"><a href="#Built-In-Procedures"><span class="tocnumber">9.1</span> <span class="toctext">Built-In Procedures:</span></a></li>
 </ul>
 </li>
-<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">9</span> <span class="toctext">follow()</span></a></li>
-<li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">10</span> <span class="toctext">senddone()</span></a></li>
-<li class="toclevel-1"><a href="#subaff-.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">11</span> <span class="toctext">subaff ( u&#160;: unitptr, i&#160;: integer )</span></a></li>
-<li class="toclevel-1"><a href="#addaff.28-u-:-unitptr.2C-id-:-integer.2C-duration-:-integer.2C-beat:-integer.2C-data0-:-integer.2C-data1:-integer.2C-data2:-integer.2C-tif-first-:-integer.2C-tif-tick-:-integer.2C-tif-last-:-integer.2C-apf--integer.29"><span class="tocnumber">12</span> <span class="toctext">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></a></li>
-<li class="toclevel-1"><a href="#secure-.28-u--unitptr-.2C-label.29"><span class="tocnumber">13</span> <span class="toctext">secure ( u&#160;: unitptr , label)</span></a></li>
-<li class="toclevel-1"><a href="#unsecure-.28u--unitptr.29"><span class="tocnumber">14</span> <span class="toctext">unsecure (u&#160;: unitptr)</span></a></li>
-<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">15</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#follow.28.29"><span class="tocnumber">10</span> <span class="toctext">follow()</span></a></li>
+<li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">11</span> <span class="toctext">senddone()</span></a></li>
+<li class="toclevel-1"><a href="#subaff-.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">12</span> <span class="toctext">subaff ( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#addaff.28-u-:-unitptr.2C-id-:-integer.2C-duration-:-integer.2C-beat:-integer.2C-data0-:-integer.2C-data1:-integer.2C-data2:-integer.2C-tif-first-:-integer.2C-tif-tick-:-integer.2C-tif-last-:-integer.2C-apf--integer.29"><span class="tocnumber">13</span> <span class="toctext">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></a></li>
+<li class="toclevel-1"><a href="#secure-.28-u--unitptr-.2C-label.29"><span class="tocnumber">14</span> <span class="toctext">secure ( u&#160;: unitptr , label)</span></a></li>
+<li class="toclevel-1"><a href="#unsecure-.28u--unitptr.29"><span class="tocnumber">15</span> <span class="toctext">unsecure (u&#160;: unitptr)</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">16</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -807,9 +808,12 @@ just prior to the hit.
  if (command(CMD_AUTO_COMBAT))
    exec("flee", self);
 </pre>
-<p>See also:
+<p>You may want to take a look at the DIL vorpalweapon() in one of the distribution zones.
+</p><p>See also:
 </p>
 <pre> &gt; wait
+ &gt; SFB_PRE
+ &gt; CMD_AUTO_DAMAGE
 </pre>
 <p><br />
 <span id="sfbdead"></span>
@@ -922,25 +926,24 @@ just prior to the hit.
 </pre>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="sfbpre"></span>
+<h1><span class="mw-headline" id="SFB_PRE">SFB_PRE</span></h1>
+<p>Command preprocessing
+</p><p>When this flag is set, the program is activated by a few special events
+which can then be blocked or changed. Currently, this event is triggered
+just prior to a spell being cast, and just prior to any sort of damage
+being given to a target.
+</p><p>Examples:
 </p>
-<pre>SFB_PRE            Command preprocessing
+<pre>  wait(SFB_PRE, command(CMD_AUTO_DAMAGE));
+  wait(SFB_PRE, command("cast"));
 </pre>
-<pre>  When this flag is set, the program is activated by a few special events
-  which can then be blocked or changed. Currently, this event is triggered
-  just prior to a spell being cast, and just prior to any sort of damage
-  being given to a target.
-</pre>
-<pre>  PRE "command(CMD_CAST)"
-</pre>
-<pre>  Assume a a spell is cast from player A on player B with a scroll C.
-</pre>
+<p>Assume a a spell is cast from player A on player B with a scroll C.
+</p>
 <pre>     'activator'... is a unitptr to A.
      'medium'   ... is a unitptr to C.
      'target'   ... is a unitptr to B.
 </pre>
-<pre>     command(CMD_CAST) will evaluate to TRUE.
+<pre>     command("cast") will evaluate to TRUE.
 </pre>
 <pre>     'argument'.... will contain a number followed by any
                     argument to the spell itself. You should
@@ -951,7 +954,7 @@ just prior to the hit.
                     to -1.
 </pre>
 <pre>Example:
-   wait(SFB_PRE, command(CMD_CAST));
+   wait(SFB_PRE, command("cast"));
 </pre>
 <pre>   s&#160;:= getword(argument);
    splno&#160;:= atoi(s);
@@ -962,7 +965,7 @@ just prior to the hit.
 </pre>
 <p><br />
 </p>
-<pre>  PRE "command(CMD_AUTO_DAMAGE)"
+<pre>  SFB_PRE "command(CMD_AUTO_DAMAGE)"
 </pre>
 <pre>  Assume that damage is given from player A to player B with a sword C.
 </pre>
