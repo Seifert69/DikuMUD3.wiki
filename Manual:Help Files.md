@@ -246,7 +246,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/East&amp;action=edit&amp;redlink=1" class="new" title="Help/East (page does not exist)">East</a></li>
 <li><a href="/index.php?title=Help/Eat&amp;action=edit&amp;redlink=1" class="new" title="Help/Eat (page does not exist)">Eat</a></li>
 <li><a href="/index.php?title=Help/Echo&amp;action=edit&amp;redlink=1" class="new" title="Help/Echo (page does not exist)">Echo</a></li>
-<li><a href="/index.php?title=Help/Elbow&amp;action=edit&amp;redlink=1" class="new" title="Help/Elbow (page does not exist)">Elbow</a></li>
+<li><a href="./Help-Elbow" title="Help/Elbow">Elbow</a></li>
 <li><a href="/index.php?title=Help/Electricalshock&amp;action=edit&amp;redlink=1" class="new" title="Help/Electricalshock (page does not exist)">Electricalshock</a></li>
 <li><a href="/index.php?title=Help/Electricityresistance&amp;action=edit&amp;redlink=1" class="new" title="Help/Electricityresistance (page does not exist)">Electricityresistance</a></li>
 <li><a href="/index.php?title=Help/Electricitysphere&amp;action=edit&amp;redlink=1" class="new" title="Help/Electricitysphere (page does not exist)">Electricitysphere</a></li>
@@ -400,7 +400,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Just&amp;action=edit&amp;redlink=1" class="new" title="Help/Just (page does not exist)">Just</a></li>
 <li><a href="/index.php?title=Help/Key&amp;action=edit&amp;redlink=1" class="new" title="Help/Key (page does not exist)">Key</a></li>
 <li><a href="/index.php?title=Help/Khorsabadassassin&amp;action=edit&amp;redlink=1" class="new" title="Help/Khorsabadassassin (page does not exist)">Khorsabadassassin</a></li>
-<li><a href="/index.php?title=Help/Kick&amp;action=edit&amp;redlink=1" class="new" title="Help/Kick (page does not exist)">Kick</a></li>
+<li><a href="./Help-Kick" title="Help/Kick">Kick</a></li>
 <li><a href="./Help-Kill" title="Help/Kill">Kill</a></li>
 <li><a href="/index.php?title=Help/Kindred&amp;action=edit&amp;redlink=1" class="new" title="Help/Kindred (page does not exist)">Kindred</a></li>
 <li><a href="./Help-Knee" title="Help/Knee">Knee</a></li>
