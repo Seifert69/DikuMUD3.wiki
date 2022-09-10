@@ -357,7 +357,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/History4&amp;action=edit&amp;redlink=1" class="new" title="Help/History4 (page does not exist)">History4</a></li>
 <li><a href="/index.php?title=Help/History5&amp;action=edit&amp;redlink=1" class="new" title="Help/History5 (page does not exist)">History5</a></li>
 <li><a href="/index.php?title=Help/History6&amp;action=edit&amp;redlink=1" class="new" title="Help/History6 (page does not exist)">History6</a></li>
-<li><a href="/index.php?title=Help/Hit&amp;action=edit&amp;redlink=1" class="new" title="Help/Hit (page does not exist)">Hit</a></li>
+<li><a href="./Help-Hit" title="Help/Hit">Hit</a></li>
 <li><a href="/index.php?title=Help/Hits&amp;action=edit&amp;redlink=1" class="new" title="Help/Hits (page does not exist)">Hits</a></li>
 <li><a href="/index.php?title=Help/Holdanimal&amp;action=edit&amp;redlink=1" class="new" title="Help/Holdanimal (page does not exist)">Holdanimal</a></li>
 <li><a href="/index.php?title=Help/Holdflight&amp;action=edit&amp;redlink=1" class="new" title="Help/Holdflight (page does not exist)">Holdflight</a></li>
@@ -401,9 +401,9 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Key&amp;action=edit&amp;redlink=1" class="new" title="Help/Key (page does not exist)">Key</a></li>
 <li><a href="/index.php?title=Help/Khorsabadassassin&amp;action=edit&amp;redlink=1" class="new" title="Help/Khorsabadassassin (page does not exist)">Khorsabadassassin</a></li>
 <li><a href="/index.php?title=Help/Kick&amp;action=edit&amp;redlink=1" class="new" title="Help/Kick (page does not exist)">Kick</a></li>
-<li><a href="/index.php?title=Help/Kill&amp;action=edit&amp;redlink=1" class="new" title="Help/Kill (page does not exist)">Kill</a></li>
+<li><a href="./Help-Kill" title="Help/Kill">Kill</a></li>
 <li><a href="/index.php?title=Help/Kindred&amp;action=edit&amp;redlink=1" class="new" title="Help/Kindred (page does not exist)">Kindred</a></li>
-<li><a href="/index.php?title=Help/Knee&amp;action=edit&amp;redlink=1" class="new" title="Help/Knee (page does not exist)">Knee</a></li>
+<li><a href="./Help-Knee" title="Help/Knee">Knee</a></li>
 <li><a href="/index.php?title=Help/Knock&amp;action=edit&amp;redlink=1" class="new" title="Help/Knock (page does not exist)">Knock</a></li>
 <li><a href="/index.php?title=Help/Kopesh&amp;action=edit&amp;redlink=1" class="new" title="Help/Kopesh (page does not exist)">Kopesh</a></li>
 <li><a href="/index.php?title=Help/Lance&amp;action=edit&amp;redlink=1" class="new" title="Help/Lance (page does not exist)">Lance</a></li>
