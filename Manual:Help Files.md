@@ -79,7 +79,7 @@ that it becomes a clickable link on the MUD server into this: &lt;a cmd='#'&gt;h
 <li><a href="/index.php?title=Help/Brimstone&amp;action=edit&amp;redlink=1" class="new" title="Help/Brimstone (page does not exist)">Brimstone</a></li>
 <li><a href="/index.php?title=Help/Broadsword&amp;action=edit&amp;redlink=1" class="new" title="Help/Broadsword (page does not exist)">Broadsword</a></li>
 <li><a href="./Help-Brownies" title="Help/Brownies">Brownies</a></li>
-<li><a href="/index.php?title=Help/Bug&amp;action=edit&amp;redlink=1" class="new" title="Help/Bug (page does not exist)">Bug</a></li>
+<li><a href="./Help-Bug" title="Help/Bug">Bug</a></li>
 <li><a href="/index.php?title=Help/Buildera&amp;action=edit&amp;redlink=1" class="new" title="Help/Buildera (page does not exist)">Buildera</a></li>
 <li><a href="/index.php?title=Help/Builder&amp;action=edit&amp;redlink=1" class="new" title="Help/Builder (page does not exist)">Builder</a></li>
 <li><a href="/index.php?title=Help/Buildterm&amp;action=edit&amp;redlink=1" class="new" title="Help/Buildterm (page does not exist)">Buildterm</a></li>

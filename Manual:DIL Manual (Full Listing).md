@@ -51,7 +51,8 @@
 <li class="toclevel-1"><a href="#addaff.28-u-:-unitptr.2C-id-:-integer.2C-duration-:-integer.2C-beat:-integer.2C-data0-:-integer.2C-data1:-integer.2C-data2:-integer.2C-tif-first-:-integer.2C-tif-tick-:-integer.2C-tif-last-:-integer.2C-apf--integer.29"><span class="tocnumber">13</span> <span class="toctext">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></a></li>
 <li class="toclevel-1"><a href="#secure-.28-u--unitptr-.2C-label.29"><span class="tocnumber">14</span> <span class="toctext">secure ( u&#160;: unitptr , label)</span></a></li>
 <li class="toclevel-1"><a href="#unsecure-.28u--unitptr.29"><span class="tocnumber">15</span> <span class="toctext">unsecure (u&#160;: unitptr)</span></a></li>
-<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">16</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#dilcopy.28-s-:-string.2C-u--unitptr-.29"><span class="tocnumber">16</span> <span class="toctext">dilcopy( s&#160;: string, u&#160;: unitptr )</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">17</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -5089,16 +5090,16 @@ dilend
 </p>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bpdc"></span>
-</p>
-<pre>dilcopy( s&#160;: string, u&#160;: unitptr )
-   s&#160;: Name template to attach to unit.
+<h1><span id="dilcopy(_s_:_string,_u_:_unitptr_)"></span><span class="mw-headline" id="dilcopy.28_s_:_string.2C_u_:_unitptr_.29">dilcopy( s&#160;: string, u&#160;: unitptr )</span></h1>
+<pre>   s&#160;: Name template to attach to unit.
    u&#160;: Unit to attach a dil program to.
-   result: Attaches a DIL program to a unit 'u', which uses a template
-           named by 's'.
+   result: Attaches a DIL program to a unit 'u', which uses a template named by 's'.
 </pre>
-<pre>---~---~---~---~---~---~---~---~---
+<p>Examples:
+</p>
+<pre>  dilcopy("master_servant@spells()", u);
+  dilcopy("spl_sleep@spells(7)", tgt);
+  dilcopy("sendmsg@spells(teleport)", targ);
 </pre>
 <p><br />
 <span id="bpsendt"></span>
