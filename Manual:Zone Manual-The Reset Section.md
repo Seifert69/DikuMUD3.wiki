@@ -123,7 +123,7 @@
 	change the doors status.  In our previous example we reset the door to
 	its status that it has when it first is loaded into the game.  If
 	however we wanted to change the door to a locked door we could do that
-	by adding the locked flag like this.
+	by adding the locked flag like this:
 </p>
 <pre>	door hallway EAST {EX_OPEN_CLOSE, EX_CLOSED,EX_LOCKED}
 	door office WEST {EX_OPEN_CLOSE, EX_CLOSED,EX_LOCKED}
