@@ -49,10 +49,16 @@
 <li class="toclevel-1"><a href="#senddone.28.29"><span class="tocnumber">11</span> <span class="toctext">senddone()</span></a></li>
 <li class="toclevel-1"><a href="#subaff-.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">12</span> <span class="toctext">subaff ( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 <li class="toclevel-1"><a href="#addaff.28-u-:-unitptr.2C-id-:-integer.2C-duration-:-integer.2C-beat:-integer.2C-data0-:-integer.2C-data1:-integer.2C-data2:-integer.2C-tif-first-:-integer.2C-tif-tick-:-integer.2C-tif-last-:-integer.2C-apf--integer.29"><span class="tocnumber">13</span> <span class="toctext">addaff( u&#160;: unitptr, id&#160;: integer, duration&#160;: integer, beat: integer, data0&#160;: integer, data1: integer, data2: integer, tif_first&#160;: integer, tif_tick&#160;: integer, tif_last&#160;: integer, apf&#160;: integer)</span></a></li>
-<li class="toclevel-1"><a href="#secure-.28-u--unitptr-.2C-label.29"><span class="tocnumber">14</span> <span class="toctext">secure ( u&#160;: unitptr , label)</span></a></li>
-<li class="toclevel-1"><a href="#unsecure-.28u--unitptr.29"><span class="tocnumber">15</span> <span class="toctext">unsecure (u&#160;: unitptr)</span></a></li>
-<li class="toclevel-1"><a href="#dilcopy.28-s-:-string.2C-u--unitptr-.29"><span class="tocnumber">16</span> <span class="toctext">dilcopy( s&#160;: string, u&#160;: unitptr )</span></a></li>
-<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">17</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
+<li class="toclevel-1"><a href="#act.28.29"><span class="tocnumber">14</span> <span class="toctext">act()</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Syntax"><span class="tocnumber">14.1</span> <span class="toctext">Syntax:</span></a></li>
+<li class="toclevel-2"><a href="#Parameters"><span class="tocnumber">14.2</span> <span class="toctext">Parameters:</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#secure-.28-u--unitptr-.2C-label.29"><span class="tocnumber">15</span> <span class="toctext">secure ( u&#160;: unitptr , label)</span></a></li>
+<li class="toclevel-1"><a href="#unsecure-.28u--unitptr.29"><span class="tocnumber">16</span> <span class="toctext">unsecure (u&#160;: unitptr)</span></a></li>
+<li class="toclevel-1"><a href="#dilcopy.28-s-:-string.2C-u--unitptr-.29"><span class="tocnumber">17</span> <span class="toctext">dilcopy( s&#160;: string, u&#160;: unitptr )</span></a></li>
+<li class="toclevel-1"><a href="#setweight.28-u-:-unitptr.2C-i--integer-.29"><span class="tocnumber">18</span> <span class="toctext">setweight( u&#160;: unitptr, i&#160;: integer )</span></a></li>
 </ul>
 </div>
 
@@ -4586,46 +4592,34 @@ dilend
 </pre>
 <pre>---~---~---~---~---~---~---~---~---
 </pre>
-<p><br />
-<span id="bpact"></span>
+<h1><span id="act()"></span><span class="mw-headline" id="act.28.29">act()</span></h1>
+<p>The purpose of act is to send a message to a number of players <b>present</b> in a room.  The room is defined as the room containing the aforementioned character (provided he himself is in the room, i.e. not in a closed container.)
 </p>
-<pre>The purpose of act is to send a message to a number of players <b>present</b> in
-a room.  The room is defined as the room containing the afore mentioned
-character (provided he himself is in the room, i.e. not in a closed
-container.)
+<h2><span class="mw-headline" id="Syntax:">Syntax:</span></h2>
+<pre> act(message, visibility, char, medium, victim, to_whom);
 </pre>
-<p><br />
+<h2><span class="mw-headline" id="Parameters:">Parameters:</span></h2>
+<p><b>message:</b> is a string that will be shown to other mobiles when the act is executed. To refer to the following arguments use the <a href="#formatters">formatters</a> listed below.
+</p><p><b>visibility:</b> is an integer that defines what happens if the mobile that is about to receive the message can't see the activator.
 </p>
-<pre>---~---~---~---~---~---~---~---~---
-</pre>
-<pre><b>Syntax:</b>
-</pre>
-<pre>act(message, visibility, char, medium, victim, to_whom);
-</pre>
-<p><br />
+<ul><li>A_SOMEONE</li></ul>
+<p>If the receiver cannot see char, replace any reference to char with <i>someone</i>.
 </p>
-<pre> <b>message</b>
-          - is a string that will be shown to other mobiles when the act is executed. To refer to the following arguments use the <a href="#formatters">formatters</a> listed below.
- <b>visibility</b>
-          - is an integer that defines what happens if the mobile that is about to receive the message can't see the activator.
-         <b>A_SOMEONE</b>
-                If the receiver cannot see char, replace any reference to char with <i>someone</i>.
-         <b>A_HIDEINV</b>
-                If the receiver cannot see char, don't send the message at all.	Use this when missing vision should eliminate the perception of the action the message represent. One instance where it is used is in smile. You would need a ridiculously sensitive ear to hear, let alone percept that someone's smiling if you can't see them. Do not use it if 'sound' is inherent in the message.
-         <b>A_ALWAYS</b>
-                Works exactly like <i>A_SOMEONE</i>, except that the receiver will see the message even when sleeping.
- <b>char</b>
-          - is a unitptr, and the most important argument in the act. If this is not valid the act will never show, leaving mobiles without the message.
- <b>medium</b>
-          - is a unit pointer, an integer or a string. Use this at your leisure.
- <b>victim</b>
-          - is a unit pointer, an integer or a string. Certain flags in the next argument rely on the validity of victim.
- <b>to_whom</b>
-          - is an integer that defines who gets the message.
-         <b>TO_ROOM</b>
-                Sends the message to the entire room, excluding 'char'.
-         <b>TO_VICT</b>
-                Sends to 'victim' only. 'victim' must be valid, naturally.
+<ul><li>A_HIDEINV</li></ul>
+<p>If the receiver cannot see char, don't send the message at all. Use this when missing vision should eliminate the perception of the action the message represent. One instance where it is used is in smile. You would need a ridiculously sensitive ear to hear, let alone percept that someone's smiling if you can't see them. Do not use it if 'sound' is inherent in the message.
+</p>
+<ul><li>A_ALWAYS</li></ul>
+<p>Works exactly like A_SOMEONE, except that the receiver will see the message even when sleeping.
+</p><p><b>char:</b> is a unitptr, and the most important argument in the act. If this is not valid the act will never show, leaving mobiles without the message.
+</p><p><b>medium:</b> is a unit pointer, an integer or a string. Use this at your leisure.
+</p><p><b>victim</b> is a unit pointer, an integer or a string. Certain flags in the next argument rely on the validity of victim.
+</p><p><b>to_whom</b> is an integer that defines who gets the message.
+</p>
+<ul><li>TO_ROOM</li></ul>
+<p>Sends the message to the entire room, excluding 'char'.
+</p>
+<ul><li>TO_VICT</li></ul>
+<pre>                Sends to 'victim' only. 'victim' must be valid, naturally.
          <b>TO_NOTVICT</b>
                 Sends the message to the entire room, excluding 'char' and 'victim'.  Perfect for bystanders in a melee.
          <b>TO_CHAR</b>
